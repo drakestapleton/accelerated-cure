@@ -12,7 +12,7 @@
 ## 1. Formal Machine-Checked Lean 4.36.0 Proofs (`proofs/OmegaBioEscape.lean`)
 
 - **Command:** `timeout --kill-after=10s 120s ~/.elan/bin/lean -DwarningAsError=true proofs/OmegaBioEscape.lean`
-- **Axiom Audit (`#print axioms`):** `17` public theorems (`10` core 2126 oncology control theorems + `7` broken-model negative controls `neg_ctrl_01..07`) depend ONLY on standard core axioms (`[]`, `[propext]`, `[propext, Quot.sound]`). Zero `sorry`, zero `native_decide`, zero custom axioms.
+- **Axiom Audit (`#print axioms`):** `17` public theorems (`10` core 2126 oncology control theorems + `7` broken-model negative controls `neg_ctrl_01..07`, `7/7` refuted) with `sorry_count: 0`, `native_decide_count: 0`, `axioms: [propext, Quot.sound]` (standard core axioms only; zero custom axioms).
 - **Core Proved Laws:**
   1. `cutset_blocks_all_survival_paths`, `pair_cutset_escape_closure`, `normal_cell_sparing`, `tumor_cell_targeted` (logic-gated minimal cut-set escape closure + AND-gate healthy-tissue sparing).
   2. `gbm_bbb_and_toxicity_soundness` (GBM `BBB_MIN = 32768` CNS exposure + `MAX_TOX = 3` additive toxicity safety ceiling).
