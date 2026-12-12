@@ -26,8 +26,8 @@ Lean 4 proofs in this repository certify formal safety, logic-gated escape-closu
 |---|---|---|
 | **M1** | Open Charter, Real Public Cancer Data Vault (`OBIO01`), Patient-Disjoint Frozen Sealed Holdout | `PASS` ([M1 Receipt](docs/evidence/M1_VAULT_RECEIPT.md)) |
 | **M2** | Bare-Silicon 48-SM GB10 (VFIO IPC) + 20-Core Grace NEON Synergy & Attractor Screener | `PASS` ([M2 Receipt](docs/evidence/M2_GB10_SCREEN_RECEIPT.md)) |
-| **M3** | Pure-OM-2 CDCL+DRAT Escape-Proof Combo Synthesis, Adaptive Control & Lean 4.36.0 Proofs | `IN_PROGRESS` |
-| **M4** | Single-Shot Sealed Turing Gain Benchmark (`turing_score.om`) & Active Wet-Lab Selection | `NOT_RUN` |
+| **M3** | Pure-OM-2 CDCL+DRAT Escape-Proof Combo Synthesis, Adaptive Control & Lean 4.36.0 Proofs | `PASS` ([M3 Receipt](docs/evidence/M3_ESCAPE_PROOF_RECEIPT.md)) |
+| **M4** | Single-Shot Sealed Turing Gain Benchmark (`turing_score.om`) & Active Wet-Lab Selection | `IN_PROGRESS` |
 | **M5** | 3D RCSB PDB Pocket Audit, ClinicalTrials.gov Autopsy, OpenFDA Toxicity & Wet-Lab Dossier | `NOT_RUN` |
 | **M6** | 672-Byte `OMSC01` Capsule, Master Audit Gate, Interplane/GitHub Landing & Discovery Board | `NOT_RUN` |
 
