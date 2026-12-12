@@ -1,0 +1,8 @@
+# Accelerated Cure Pinned Toolchain Manifest
+omc_path=/home/drakestapleton/omega-mv/seed/out/omc
+omc_sha256=6ac2b1e7bd9b37f8800a0199960f9cb8170707d9fc58f51f3f00125a2d070173
+omega_inspector=/home/drakestapleton/.local/bin/omega-inspector
+lean_bin=/home/drakestapleton/.elan/bin/lean
+lean_version=4.36.0
+target_arch=aarch64-linux-static-elf
+gpu_silicon=NVIDIA_GB10_SM121_48SM_VFIO_IPC
