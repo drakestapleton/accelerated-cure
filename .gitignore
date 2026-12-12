@@ -6,6 +6,7 @@ data/raw/*.json
 data/raw/*.pdb
 data/raw/*.txt
 !data/raw/RAW_SHA256SUMS.txt
+!data/raw/CLINICAL_SHA256SUMS.txt
 
 # Compiled binaries and transient build outputs
 build/
