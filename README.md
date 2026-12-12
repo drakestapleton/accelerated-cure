@@ -46,7 +46,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## Public Repositories
 
-- **Canonical Interplane Forge:** https://interplane.io/drakestapleton/accelerated-cure
+- **Canonical Interplane Mirror (`git clone`):** https://interplane.io/drakestapleton/accelerated-cure.git/info/refs
 - **GitHub Mirror:** https://github.com/drakestapleton/accelerated-cure
 
 ## License

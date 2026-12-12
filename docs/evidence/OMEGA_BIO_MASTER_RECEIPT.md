@@ -1,7 +1,7 @@
 # Accelerated Cure: Master End-to-End Verification Receipt (Milestones 1 through 6)
 
 - **Repository:** `accelerated-cure` (`Accelerated Cure / Omega-Bio`)
-- **Canonical Forge (Interplane):** https://interplane.io/drakestapleton/accelerated-cure
+- **Canonical Interplane Mirror (`git clone`):** https://interplane.io/drakestapleton/accelerated-cure.git/info/refs
 - **GitHub Mirror:** https://github.com/drakestapleton/accelerated-cure
 - **Date:** 2026-12-12
 - **Author:** M. Drake Stapleton (`ORCID 0009-0002-6890-7111`)
