@@ -161,7 +161,12 @@ if [ "$thm_cnt" -lt 17 ]; then
   echo "FAIL: expected >= 17 Lean theorems, got $thm_cnt" >&2
   exit 1
 fi
-echo "PASS [m3_lean4]: theorems=$thm_cnt sorry=0 native_decide=0 standard_axioms_only"
+ax_cnt=$(echo "$lean_out" | grep -c "^'OmegaBioEscape\.")
+if [ "$ax_cnt" -ne "$thm_cnt" ]; then
+  echo "FAIL: expected #print axioms for all $thm_cnt theorems, got $ax_cnt" >&2
+  exit 1
+fi
+echo "PASS [m3_lean4]: theorems=$thm_cnt axioms_printed=$ax_cnt/$thm_cnt sorry=0 native_decide=0 standard_axioms_only"
 expect_rc 0  "m3_escape_sat"       timeout --kill-after=10s 60s ./build/obio_escape_sat
 unsat_cnt=$(grep -c 'UNSAT_CERTIFIED_NO_ESCAPE' data/sealed/M3_ESCAPE_PROOFS.tsv)
 if [ "$unsat_cnt" -ne 9 ]; then

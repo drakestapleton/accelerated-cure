@@ -278,6 +278,7 @@ end OmegaBioEscape
 #print axioms OmegaBioEscape.cutset_blocks_all_survival_paths
 #print axioms OmegaBioEscape.pair_cutset_escape_closure
 #print axioms OmegaBioEscape.normal_cell_sparing
+#print axioms OmegaBioEscape.tumor_cell_targeted
 #print axioms OmegaBioEscape.gbm_bbb_and_toxicity_soundness
 #print axioms OmegaBioEscape.attractor_lyapunov_one_step
 #print axioms OmegaBioEscape.attractor_finite_basin_exit

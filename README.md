@@ -32,7 +32,7 @@ Lean 4 Audit Metadata: `sorry_count: 0`, `native_decide_count: 0`, `axioms: [pro
 | **M3** | Pure-OM-2 CDCL+DRAT Escape-Proof Combo Synthesis, Adaptive Control & Lean 4.36.0 Proofs (`17` theorems, `7/7` broken-model negative controls refuted) | `PASS` ([M3 Receipt](docs/evidence/M3_ESCAPE_PROOF_RECEIPT.md)) |
 | **M4** | Single-Shot Sealed Turing Gain Benchmark (`T2A = +29,457.69` Turings, `6.59x` Active vs Random IG speedup, `7/7` controls) | `PASS` ([M4 Receipt](docs/evidence/M4_TURING_SEALED_RECEIPT.md)) |
 | **M5** | 3D RCSB PDB Pocket Audit (`6/6`), ClinicalTrials.gov v2 + OpenFDA Autopsy (`54/54` JSONs, `4/4` neg controls) & Wet-Lab Dossier | `PASS` ([M5 Receipt](docs/evidence/M5_STRUCT_CLINICAL_RECEIPT.md), [Wet-Lab Dossier](docs/WETLAB_PROTOCOL_DOSSIER.md)) |
-| **M6** | 672-byte `OMSC01` Proof Capsule (`omh08_x0=0xbee6935b50e56fcf`), Master Audit Gate (`scripts/gate_all.sh`), `SHA256SUMS.txt` & Public Release | `PASS` ([Master Receipt](docs/evidence/OMEGA_BIO_MASTER_RECEIPT.md)) |
+| **M6** | 672-byte `OMSC01` Proof Capsule (`omh08_x0=0x0d9d93aa73bf6083`), Master Audit Gate (`scripts/gate_all.sh`), `SHA256SUMS.txt` & Public Release | `PASS` ([Master Receipt](docs/evidence/OMEGA_BIO_MASTER_RECEIPT.md)) |
 
 ## Reproducible Verification
 

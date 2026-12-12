@@ -48,10 +48,10 @@ Defaults: `FULL_WORKLOAD_GPU_PASS`, `workload_kind=gemm`, `payload_bytes=524288`
 ## 3. 672-Byte Goldilocks `OMSC01` Proof-Carrying Capsule (`src/obio_capsule.om`)
 
 - **Engine:** `src/obio_capsule.om` (`omega-inspector scan --strict --json`: `rc=0 CLEAN`, `functions=46, reg_over=0, unbounded_while=0, call_cycles=0, err16_syntax=0`, `30,516 B` static AArch64 ELF).
-- **Capsule Artifact:** `docs/evidence/accelerated_cure_m6.omp` (`672`-byte binary, `sha256: 487d01bc775149c7e4fa187053b50c8222ca0f63992f8d033ef2ef3bbd5a765d`).
-- **Evidence Sealed:** `36` repository files (`415,855` bytes across Milestones 1 through 5, specs, Pure-OM-2 engines, `proofs/OmegaBioEscape.lean`, `LICENSE`, `NOTICE`), live-audited `17` Lean theorems (`0 sorry`, `0 native_decide`, `0` custom axioms).
-- **Goldilocks `F_p` Accumulator (`omh08_x0`):** `0xbee6935b50e56fcf`
-- **10-Stage Digest Chain Root (`root_digest`):** `0xa5c36cca5162ac5f`
+- **Capsule Artifact:** `docs/evidence/accelerated_cure_m6.omp` (`672`-byte binary, `sha256: b7e163d9101594ccca6ccc9bef47202c7384a9f2cabc9a1fdd714cdea39e8a02`).
+- **Evidence Sealed:** `36` repository files (`415,904` bytes across Milestones 1 through 5, specs, Pure-OM-2 engines, `proofs/OmegaBioEscape.lean`, `LICENSE`, `NOTICE`), live-audited `17/17` Lean theorems with `#print axioms` on every theorem (`0 sorry`, `0 native_decide`, `0` custom axioms).
+- **Goldilocks `F_p` Accumulator (`omh08_x0`):** `0x0d9d93aa73bf6083`
+- **10-Stage Digest Chain Root (`root_digest`):** `0xa1270afcfbda1da2`
 - **Independent Verification (`~/.local/bin/omega-inspector verify-capsule docs/evidence/accelerated_cure_m6.omp`):** `rc=0 PASS` (bit-exact `omh08_x0` and `root_digest`).
 - **1-Bit Witness Tamper Controls:**
   - `./build/obio_capsule --neg-tamper` -> `rc=61` (`OBIO_CAPSULE_FAIL_TAMPER`, `PASS`).
