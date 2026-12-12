@@ -1,0 +1,13 @@
+rank	cohort	drug_a	drug_b	cross_pathway	k_pos_split	m_hyp	ig_microbits	assay_cost	ig_per_cost_ub
+1	NCI60_SOLID	Celecoxib	Nilotinib	1	35	64	993651	1	993651
+2	NCI60_SOLID	Thalidomide	Paclitaxel	1	35	64	993651	1	993651
+3	NCI60_SOLID	Temozolomide	Celecoxib	1	16	38	981941	1	981941
+4	NCI60_SOLID	Cisplatin	Temozolomide	1	12	29	978449	1	978449
+5	GBM	Temozolomide	Sorafenib tosylate	1	10	19	998001	2	499000
+6	NCI60_SOLID	Docetaxel	Celecoxib	1	2	15	566510	1	566510
+7	NCI60_SOLID	Thalidomide	Temozolomide	1	2	15	566510	1	566510
+8	NCI60_SOLID	Vorinostat	Everolimus	1	2	13	619382	1	619382
+9	KRAS_NSCLC	Vorinostat	Pazopanib hydrochloride	1	5	11	994030	2	497015
+10	NCI60_SOLID	Sirolimus	Lapatinib ditosylate	1	1	7	591673	1	591673
+11	NCI60_SOLID	Temozolomide	Docetaxel	1	1	6	650022	1	650022
+12	NCI60_SOLID	Sirolimus	Temozolomide	1	1	5	721928	1	721928

@@ -1,0 +1,6 @@
+budget_bq	active_consistent_H	random_mean_consistent_H	active_sealed_acc_permille	random_sealed_acc_permille	active_info_bits_x100	random_info_bits_x100
+4	19	63	988	988	175	2
+8	11	49	988	988	254	38
+12	4	41	988	982	400	64
+16	1	34	988	982	600	91
+24	1	29	988	982	600	114

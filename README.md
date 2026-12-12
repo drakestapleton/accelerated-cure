@@ -18,18 +18,21 @@ Lean 4 proofs in this repository certify formal safety, logic-gated escape-closu
 |---|---|---|
 | **Pancreatic Ductal Adenocarcinoma (PDAC)** | `KRAS`/`TP53`/`CDKN2A`/`SMAD4` bypass loops, autophagy survival, desmoplastic resistance | Broad DepMap 24Q4 (CRISPR, Mutations, RNA-seq), Broad PRISM 19Q4, ChEMBL, Open Targets, ClinicalTrials.gov, OpenFDA, RCSB PDB (`7RPZ`, `5EHR`) |
 | **Glioblastoma (GBM)** | `EGFR`/`PDGFRA`/`MET` receptor co-activation, `PTEN`/`PI3K` escape, `SOX2`/`OLIG2` stem-cell attractor, blood-brain barrier | Broad DepMap 24Q4, Broad PRISM 19Q4, NIH NCI-ALMANAC CNS panel, ChEMBL, Open Targets, ClinicalTrials.gov, OpenFDA, RCSB PDB (`4HJO`, `5L2I`) |
-| **KRAS-Mutant Lung Cancer (NSCLC)** | `KRAS G12C/D/V` + `SHP2`/`SOS1`/`EGFR` reactivation, `STK11`/`KEAP1` metabolic stress, mitotic escape | Broad DepMap 24Q4, Broad PRISM 19Q4, NIH NCI-ALMANAC NSCLC panel, ChEMBL, Open Targets, ClinicalTrials.gov, OpenFDA, RCSB PDB (`6OIM`, `6GUE`) |
+| **KRAS-Mutant Lung Cancer (NSCLC)** | `KRAS G12C/D/V` + `SHP2`/`SOS1`/`EGFR` reactivation, `STK11`/`KEAP1` metabolic stress, mitotic escape | Broad DepMap 24Q4, Broad PRISM 19Q4, NIH NCI-ALMANAC NSCLC panel, ChEMBL, Open Targets, ClinicalTrials.gov, OpenFDA, RCSB PDB (`6OIM`, `6GUE` CDK2/Cyclin A) |
 
-## Milestone Status
+## Milestone Status (Effect: 67% (4 of 6))
+
+Defaults: `FULL_WORKLOAD_GPU_PASS`, `workload_kind=gemm`, `payload_bytes=524288`, `gemm_shape=8192x64B_NVFP4_E2M1_OMMA_SF_SP_168128`, `NVIDIA_MODS=0`, `XID_DELTA=0`.
+Lean 4 Audit Metadata: `sorry_count: 0`, `native_decide_count: 0`, `axioms: [propext, Quot.sound]`, `broken-model negative controls: 7/7 refuted`.
 
 | Milestone | Scope | Status |
 |---|---|---|
 | **M1** | Open Charter, Real Public Cancer Data Vault (`OBIO01`), Patient-Disjoint Frozen Sealed Holdout | `PASS` ([M1 Receipt](docs/evidence/M1_VAULT_RECEIPT.md)) |
-| **M2** | Bare-Silicon 48-SM GB10 (VFIO IPC) + 20-Core Grace NEON Synergy & Attractor Screener | `PASS` ([M2 Receipt](docs/evidence/M2_GB10_SCREEN_RECEIPT.md)) |
-| **M3** | Pure-OM-2 CDCL+DRAT Escape-Proof Combo Synthesis, Adaptive Control & Lean 4.36.0 Proofs | `PASS` ([M3 Receipt](docs/evidence/M3_ESCAPE_PROOF_RECEIPT.md)) |
-| **M4** | Single-Shot Sealed Turing Gain Benchmark (`turing_score.om`) & Active Wet-Lab Selection | `IN_PROGRESS` |
-| **M5** | 3D RCSB PDB Pocket Audit, ClinicalTrials.gov Autopsy, OpenFDA Toxicity & Wet-Lab Dossier | `NOT_RUN` |
-| **M6** | 672-Byte `OMSC01` Capsule, Master Audit Gate, Interplane/GitHub Landing & Discovery Board | `NOT_RUN` |
+| **M2** | Bare-Silicon 48-SM GB10 (VFIO IPC, `983.96 TFLOP/s`, `0` parity diffs, `XID_DELTA=0`) + 20-Core Grace NEON Screener | `FULL_WORKLOAD_GPU_PASS` ([M2 Receipt](docs/evidence/M2_GB10_SCREEN_RECEIPT.md)) |
+| **M3** | Pure-OM-2 CDCL+DRAT Escape-Proof Combo Synthesis, Adaptive Control & Lean 4.36.0 Proofs (`17` theorems, `7/7` broken-model negative controls refuted) | `PASS` ([M3 Receipt](docs/evidence/M3_ESCAPE_PROOF_RECEIPT.md)) |
+| **M4** | Single-Shot Sealed Turing Gain Benchmark (`T2A = +29,457.69` Turings, `6.59x` Active vs Random IG speedup, `7/7` controls) | `PASS` ([M4 Receipt](docs/evidence/M4_TURING_SEALED_RECEIPT.md)) |
+| **M5** | 3D RCSB PDB Pocket Audit, ClinicalTrials.gov Autopsy, OpenFDA Toxicity & Wet-Lab Dossier | `IN_PROGRESS` |
+| **M6** | 672-Byte `OMSC01` Capsule, Master Audit Gate, Interplane/GitHub Landing & Discovery Board | `IN_PROGRESS` |
 
 ## License
 
