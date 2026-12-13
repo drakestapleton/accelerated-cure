@@ -1,0 +1,16 @@
+claim_id	T2A_PRISM_ALL_UNSEEN_PATIENTS
+dataset_path	data/sealed/M4_TURING_SCORES.tsv
+expected_dataset_sha256	AUTO
+kernel_manifest_path	NONE
+kernel_bin_path	NONE
+proof_path	NONE
+proof_status	UNCHECKED
+promote_empirical_to_theorem	0
+claimed_evidence_grade	2
+outcome	SUPPORTED
+point_est	29457.688927
+interval_lo	29457.688927
+interval_hi	29457.688927
+threshold	0.000000
+conditional	AUTO
+critique_registry_path	specs/CRITIQUES_V2.tsv

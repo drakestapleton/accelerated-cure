@@ -1,0 +1,10 @@
+kernel_sha256	1d9c0f07c401fd31213cf76995fcfea2432c4aa24c2eb794eb6c4e1f16c80131
+proof_sha256	9cd9bff1474547442e41a3a693c4081b4e476c33638948c51ad412e4d5841cc0
+thm_id	OmegaBioV2Dual_15thms
+used_axioms	NONE
+result	PASS
+evidentia_result	PASS
+lean_result	PASS
+semantic_parity	PASS
+dual_verified	1
+proof_status	DUAL_VERIFIED

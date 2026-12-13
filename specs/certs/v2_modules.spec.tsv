@@ -1,0 +1,16 @@
+claim_id	CRIT01_OPEN_WORLD_COESSENTIAL_MODULES
+dataset_path	data/sealed/V2_COESSENTIAL_MODULES.tsv
+expected_dataset_sha256	AUTO
+kernel_manifest_path	data/sealed/v2_core.dual.manifest.tsv
+kernel_bin_path	/home/drakestapleton/workspace/omega-evidentia/build/evidentia_kernel
+proof_path	data/sealed/v2_core.omev
+proof_status	DUAL_VERIFIED
+promote_empirical_to_theorem	0
+claimed_evidence_grade	2
+outcome	SUPPORTED
+point_est	0.590867
+interval_lo	0.494300
+interval_hi	0.660400
+threshold	0.000000
+conditional	AUTO
+critique_registry_path	specs/CRITIQUES_V2.tsv
