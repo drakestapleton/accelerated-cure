@@ -5,17 +5,17 @@ drug_name	primary_cohort	cns_mpo_q16	bbb_pass	ctgov_total	ctgov_completed	ctgov_
 trametinib	PDAC	19442	0	17	7	1	4	0	1	15	0	0	0	0	0	NONE
 romidepsin	PDAC	26432	0	4	3	0	1	0	0	15	158	0	82	0	0	hematologic+cardiac_qt
 ceritinib	PDAC	30692	0	3	1	1	1	0	0	15	0	0	0	0	0	NONE
-podophyllotoxin	PDAC	50899	1	5	2	1	0	0	0	15	0	2	2	0	12	hepatic+cardiac_qt+neurologic
-panobinostat	PDAC	65536	1	2	0	0	2	0	0	15	182	0	0	0	0	hematologic
+dasatinib	PDAC	33641	1	10	5	0	3	0	0	15	788	0	0	441	0	hematologic+pulmonary
+imatinib	PDAC	25777	0	4	2	0	2	0	0	15	0	0	0	766	0	pulmonary
 belinostat	GBM	63351	1	1	1	0	0	0	0	15	144	0	0	49	16	hematologic+pulmonary+neurologic
-thiram	GBM	60074	1	0	0	0	0	0	0	7	2	1	0	0	0	hematologic+hepatic
-ruxolitinib	GBM	63351	1	3	1	1	1	0	0	15	2928	0	0	600	0	hematologic+pulmonary
-trapidil	GBM	65536	1	0	0	0	0	0	0	15	0	2	11	3	6	hepatic+cardiac_qt+pulmonary+neurologic
-copanlisib	KRAS_NSCLC	28835	0	2	2	0	0	0	0	15	82	0	0	17	0	hematologic+pulmonary
+axitinib	GBM	57999	1	5	2	0	1	2	0	15	0	0	0	0	0	NONE
+vorinostat	GBM	65536	1	14	10	0	3	0	0	15	769	0	0	188	0	hematologic+pulmonary
+aspirin	GBM	65536	1	2	0	0	1	0	0	15	0	0	0	51834	27237	pulmonary+neurologic
+everolimus	KRAS_NSCLC	10922	0	21	14	0	4	0	0	15	559	0	0	1324	0	hematologic+pulmonary
 erlotinib	KRAS_NSCLC	57671	1	463	10	0	5	0	0	15	694	0	0	1389	0	hematologic+pulmonary
 bortezomib	KRAS_NSCLC	53302	1	29	13	0	4	2	0	15	4562	0	0	1684	1999	hematologic+pulmonary+neurologic
 lapatinib	GBM	18568	0	7	6	1	0	0	0	15	647	0	0	287	0	hematologic+pulmonary
-lenvatinib	GBM	48387	1	4	1	0	1	1	0	15	590	0	0	0	0	hematologic
+acetylcysteine	GBM	65536	1	2	0	1	1	0	0	15	0	0	0	1609	0	pulmonary
 regorafenib	GBM	47622	1	8	6	2	0	0	1	15	0	0	0	0	0	NONE
 sirolimus	KRAS_NSCLC	10922	0	47	14	0	4	1	0	15	396	0	0	531	0	hematologic+pulmonary
 
@@ -23,31 +23,31 @@ sirolimus	KRAS_NSCLC	10922	0	47	14	0	4	1	0	15	396	0	0	531	0	hematologic+pulmonar
 drug_name	cohort	ctgov_total	ctgov_completed	ctgov_recruiting	ctgov_terminated	ctgov_withdrawn	ctgov_phase3
 erlotinib	PDAC	91	12	0	5	0	1
 regorafenib	PDAC	8	4	1	2	0	0
-podophyllotoxin	GBM	18	9	2	2	0	5
+imatinib	GBM	14	11	0	3	0	2
 erlotinib	GBM	24	16	0	3	0	0
 sirolimus	GBM	43	17	0	3	0	0
 romidepsin	KRAS_NSCLC	4	3	0	1	0	0
 ceritinib	KRAS_NSCLC	31	9	1	4	0	1
-podophyllotoxin	KRAS_NSCLC	72	10	1	3	3	2
-panobinostat	KRAS_NSCLC	7	5	0	1	1	0
+aspirin	KRAS_NSCLC	8	2	0	1	1	2
+vorinostat	KRAS_NSCLC	7	5	0	1	1	0
 lapatinib	KRAS_NSCLC	6	4	0	1	0	0
 
 [SECTION_2_M3_AND_BENCHMARK_COMBO_AUDIT]
 cohort	source	combo_size	drug_1	drug_2	drug_3	ctgov_combo_total	ctgov_completed	ctgov_recruiting	ctgov_terminated	ctgov_withdrawn	registry_class	max_organ_overlap	overlap_classes	schedule_flag	min_bbb_q16	gbm_bbb_gate
 PDAC	M3_TSV_PARSED	3	trametinib	romidepsin	ceritinib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	1	NONE	NO_SHARED_OVERLAP	19442	NA_NON_GBM
-PDAC	M3_TSV_PARSED	3	trametinib	podophyllotoxin	romidepsin	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	cardiac_qt	STAGGER_SCHED_REQUIRED	19442	NA_NON_GBM
-PDAC	M3_TSV_PARSED	3	panobinostat	trametinib	ceritinib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	1	NONE	NO_SHARED_OVERLAP	19442	NA_NON_GBM
-GBM	M3_RECEIPT_CANON	3	belinostat	thiram	podophyllotoxin	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic+hepatic+neurologic	STAGGER_SCHED_REQUIRED	50899	GBM_BBB_PASS
-GBM	M3_RECEIPT_CANON	3	belinostat	podophyllotoxin	ruxolitinib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic+pulmonary+neurologic	STAGGER_SCHED_REQUIRED	50899	GBM_BBB_PASS
-GBM	M3_RECEIPT_CANON	3	belinostat	thiram	trapidil	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic+hepatic+pulmonary+neurologic	STAGGER_SCHED_REQUIRED	60074	GBM_BBB_PASS
-KRAS_NSCLC	M3_RECEIPT_CANON	3	podophyllotoxin	romidepsin	copanlisib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic+cardiac_qt	STAGGER_SCHED_REQUIRED	26432	NA_NON_GBM
-KRAS_NSCLC	M3_RECEIPT_CANON	3	romidepsin	ceritinib	copanlisib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic	STAGGER_SCHED_REQUIRED	26432	NA_NON_GBM
-KRAS_NSCLC	M3_RECEIPT_CANON	3	panobinostat	podophyllotoxin	copanlisib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic	STAGGER_SCHED_REQUIRED	28835	NA_NON_GBM
+PDAC	M3_TSV_PARSED	3	trametinib	dasatinib	romidepsin	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic	STAGGER_SCHED_REQUIRED	19442	NA_NON_GBM
+PDAC	M3_TSV_PARSED	3	trametinib	romidepsin	imatinib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	1	NONE	NO_SHARED_OVERLAP	19442	NA_NON_GBM
+GBM	M3_TSV_PARSED	3	aspirin	belinostat	axitinib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	pulmonary+neurologic	STAGGER_SCHED_REQUIRED	57999	GBM_BBB_PASS
+GBM	M3_TSV_PARSED	3	aspirin	axitinib	vorinostat	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	pulmonary	STAGGER_SCHED_REQUIRED	57999	GBM_BBB_PASS
+GBM	M3_TSV_PARSED	3	belinostat	axitinib	acetylcysteine	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	pulmonary	STAGGER_SCHED_REQUIRED	57999	GBM_BBB_PASS
+KRAS_NSCLC	M3_TSV_PARSED	3	romidepsin	sirolimus	ceritinib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic	STAGGER_SCHED_REQUIRED	10922	NA_NON_GBM
+KRAS_NSCLC	M3_TSV_PARSED	3	aspirin	romidepsin	ceritinib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	1	NONE	NO_SHARED_OVERLAP	26432	NA_NON_GBM
+KRAS_NSCLC	M3_TSV_PARSED	3	everolimus	romidepsin	ceritinib	0	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic	STAGGER_SCHED_REQUIRED	10922	NA_NON_GBM
 KRAS_NSCLC	CLINICAL_BENCHMARK	1	erlotinib	-	-	463	10	0	5	0	VALIDATED_CLINICAL_STANDARD	1	NONE	NO_SHARED_OVERLAP	57671	NA_NON_GBM
 PDAC	CLINICAL_BENCHMARK	1	erlotinib	-	-	91	12	0	5	0	VALIDATED_CLINICAL_STANDARD	1	NONE	NO_SHARED_OVERLAP	57671	NA_NON_GBM
 KRAS_NSCLC	CLINICAL_BENCHMARK	1	ceritinib	-	-	31	9	1	4	0	VALIDATED_CLINICAL_STANDARD	0	NONE	NO_SHARED_OVERLAP	30692	NA_NON_GBM
 GBM	CLINICAL_BENCHMARK	1	regorafenib	-	-	8	6	2	0	0	VALIDATED_CLINICAL_STANDARD	0	NONE	NO_SHARED_OVERLAP	47622	GBM_BBB_PASS
 GBM	CLINICAL_BENCHMARK	2	erlotinib	sirolimus	-	4	4	0	0	0	VALIDATED_CLINICAL_STANDARD	2	hematologic+pulmonary	STAGGER_SCHED_REQUIRED	10922	GBM_BBB_FAIL_BELOW_32768
 KRAS_NSCLC	CLINICAL_BENCHMARK	2	bortezomib	erlotinib	-	1	0	0	1	0	FAILED_TRIAL_AUTOPSY	2	hematologic+pulmonary	STAGGER_SCHED_REQUIRED	53302	NA_NON_GBM
-PDAC	CLINICAL_BENCHMARK	1	panobinostat	-	-	2	0	0	2	0	FAILED_TRIAL_AUTOPSY	1	NONE	NO_SHARED_OVERLAP	65536	NA_NON_GBM
+GBM	CLINICAL_BENCHMARK	1	imatinib	-	-	14	11	0	3	0	VALIDATED_CLINICAL_STANDARD	1	NONE	NO_SHARED_OVERLAP	25777	GBM_BBB_FAIL_BELOW_32768
 KRAS_NSCLC	CLINICAL_BENCHMARK	2	lapatinib	sirolimus	-	1	0	0	0	0	NOVEL_UNTESTED_REPURPOSING_CANDIDATE	2	hematologic+pulmonary	STAGGER_SCHED_REQUIRED	10922	NA_NON_GBM

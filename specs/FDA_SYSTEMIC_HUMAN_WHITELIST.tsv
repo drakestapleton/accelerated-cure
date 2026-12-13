@@ -1,0 +1,84 @@
+drug_name	fda_systemic_status	route	us_fda_approval_note
+abemaciclib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CDK4/6 inhibitor (Verzenio)
+acetylcysteine	ACTIVE_FDA_SYSTEMIC	ORAL_IV_SYSTEMIC	FDA approved systemic mucolytic and antidote
+acitretin	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved systemic retinoid (Soriatane)
+adenosine-phosphate	REJECTED_NON_SYSTEMIC_OR_NON_US	METABOLITE_NON_FDA	Endogenous nucleotide supplement; not an FDA approved systemic drug
+afatinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved EGFR/ERBB2 inhibitor (Gilotrif)
+alectinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CNS-penetrant ALK inhibitor (Alecensa)
+aminophylline	ACTIVE_FDA_SYSTEMIC	ORAL_IV_SYSTEMIC	FDA approved systemic xanthine bronchodilator
+aspirin	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved systemic NSAID
+axitinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved VEGFR inhibitor (Inlyta)
+belinostat	ACTIVE_FDA_SYSTEMIC	IV_SYSTEMIC	FDA approved HDAC inhibitor (Beleodaq, PTCL)
+bortezomib	ACTIVE_FDA_SYSTEMIC	IV_SC_SYSTEMIC	FDA approved proteasome inhibitor (Velcade)
+bosutinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved BCR-ABL/SRC kinase inhibitor (Bosulif)
+brigatinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CNS-penetrant ALK inhibitor (Alunbrig)
+cabozantinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved MET/VEGFR/RET inhibitor (Cabometyx)
+caffeine	REJECTED_NON_SYSTEMIC_OR_NON_US	OTC_STIMULANT	OTC dietary stimulant excluded from systemic oncology regimen synthesis
+carbendazim	REJECTED_NON_SYSTEMIC_OR_NON_US	AGROCHEMICAL_FUNGICIDE	Agricultural benzimidazole fungicide; not an FDA human drug
+celecoxib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved COX-2 inhibitor (Celebrex)
+ceritinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved ALK/IGF1R inhibitor (Zykadia)
+cisplatin	ACTIVE_FDA_SYSTEMIC	IV_SYSTEMIC	FDA approved platinum cytotoxic chemotherapy
+copanlisib	WITHDRAWN_ACCEL_FDA_SYSTEMIC	IV_SYSTEMIC	US FDA accelerated approval (Aliqopa, FL) withdrawn 2023-2024
+crizotinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved ALK/MET/ROS1 inhibitor (Xalkori)
+dabrafenib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved BRAF inhibitor (Tafinlar)
+dasatinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved BCR-ABL/SRC/PDGFR inhibitor (Sprycel)
+dimethyl-fumarate	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CNS-active NRF2 activator (Tecfidera)
+docetaxel	ACTIVE_FDA_SYSTEMIC	IV_SYSTEMIC	FDA approved systemic taxane chemotherapy (Taxotere)
+enasidenib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved IDH2 inhibitor (Idhifa)
+erlotinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved EGFR inhibitor (Tarceva)
+everolimus	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved mTOR inhibitor (Afinitor, including CNS SEGA)
+gefitinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved EGFR inhibitor (Iressa)
+icotinib	REJECTED_NON_SYSTEMIC_OR_NON_US	NON_US_ONLY	China-only EGFR inhibitor; not US FDA approved
+idelalisib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved PI3K-delta inhibitor (Zydelig, active in CLL; FL/SLL withdrawn 2022)
+imatinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved BCR-ABL/KIT/PDGFR inhibitor (Gleevec)
+inosine	REJECTED_NON_SYSTEMIC_OR_NON_US	METABOLITE_NON_FDA	Endogenous nucleoside supplement; not US FDA approved
+isoprenaline	REJECTED_NON_SYSTEMIC_OR_NON_US	EMERGENCY_VASOACTIVE	Emergency cardiac beta-agonist excluded from systemic oncology synthesis
+lapatinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved EGFR/ERBB2 inhibitor (Tykerb)
+L-Cystine	REJECTED_NON_SYSTEMIC_OR_NON_US	AMINO_ACID_NON_FDA	Endogenous amino acid; not an FDA systemic drug
+lenvatinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved multi-RTK inhibitor (Lenvima)
+L-glutamic-acid	REJECTED_NON_SYSTEMIC_OR_NON_US	AMINO_ACID_NON_FDA	Endogenous amino acid; not an FDA systemic drug
+lidocaine	REJECTED_NON_SYSTEMIC_OR_NON_US	LOCAL_ANESTHETIC	Local anesthetic / acute antiarrhythmic excluded from oncology combinations
+lovastatin	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved systemic HMG-CoA reductase inhibitor
+masitinib	REJECTED_NON_SYSTEMIC_OR_NON_US	VETERINARY_ONLY	Veterinary canine mastocytoma TKI (Kinavet); not FDA human approved
+niclosamide	REJECTED_NON_SYSTEMIC_OR_NON_US	NON_SYSTEMIC_LUMINAL	Discontinued US luminal GI anthelmintic with negligible systemic oral bioavailability
+nicotinamide	REJECTED_NON_SYSTEMIC_OR_NON_US	OTC_VITAMIN	Vitamin B3 supplement; not an FDA prescription systemic drug
+nilotinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved BCR-ABL/KIT inhibitor (Tasigna)
+nintedanib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved FGFR/PDGFR/VEGFR inhibitor (Ofev)
+niraparib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved PARP inhibitor (Zejula)
+olaparib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved PARP inhibitor (Lynparza)
+olmutinib	REJECTED_NON_SYSTEMIC_OR_NON_US	NON_US_DISCONTINUED	South Korea-only discontinued EGFR inhibitor; not US FDA approved
+osimertinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CNS-penetrant EGFR inhibitor (Tagrisso)
+paclitaxel	ACTIVE_FDA_SYSTEMIC	IV_SYSTEMIC	FDA approved systemic taxane chemotherapy (Taxol)
+palbociclib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CDK4/6 inhibitor (Ibrance)
+panobinostat	WITHDRAWN_ACCEL_FDA_SYSTEMIC	ORAL_SYSTEMIC	US FDA accelerated approval (Farydak, MM) withdrawn March 2022
+pazopanib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved multi-RTK inhibitor (Votrient)
+phenylbutyrate	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved systemic HDACi/nitrogen scavenger (Buphenyl)
+pimecrolimus	REJECTED_NON_SYSTEMIC_OR_NON_US	TOPICAL_ONLY	Topical-only calcineurin inhibitor cream (Elidel); not systemic
+podophyllotoxin	REJECTED_NON_SYSTEMIC_OR_NON_US	TOPICAL_ONLY	Topical-only antimitotic (Condylox, genital warts); not a systemic human drug
+ponatinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved BCR-ABL/FGFR/PDGFR inhibitor (Iclusig)
+rasagiline	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CNS MAO-B inhibitor (Azilect)
+regorafenib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved multi-kinase inhibitor (Stivarga)
+ribociclib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CDK4/6 inhibitor (Kisqali)
+riluzole	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CNS-penetrant glutamate modulator (Rilutek)
+romidepsin	ACTIVE_FDA_SYSTEMIC	IV_SYSTEMIC	FDA approved HDAC inhibitor (Istodax, active in CTCL; PTCL withdrawn 2021)
+rosmarinic-acid	REJECTED_NON_SYSTEMIC_OR_NON_US	BOTANICAL_NON_FDA	Botanical dietary polyphenol; not an FDA approved drug
+ruxolitinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved JAK1/2 inhibitor (Jakafi)
+sirolimus	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved mTOR inhibitor (Rapamune)
+sorafenib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved RAF/VEGFR/PDGFR inhibitor (Nexavar)
+sulfasalazine	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved systemic anti-inflammatory (Azulfidine)
+sulindac	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved systemic NSAID (Clinoril)
+sunitinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved multi-RTK inhibitor (Sutent)
+temozolomide	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CNS-penetrant DNA alkylator (Temodar, GBM)
+temsirolimus	ACTIVE_FDA_SYSTEMIC	IV_SYSTEMIC	FDA approved mTOR inhibitor (Torisel)
+thalidomide	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved immunomodulatory agent (Thalomid, MM)
+thiram	REJECTED_NON_SYSTEMIC_OR_NON_US	AGROCHEMICAL_TOPICAL	Industrial fungicide and topical scabicide; NOT a systemic FDA human drug
+toceranib	REJECTED_NON_SYSTEMIC_OR_NON_US	VETERINARY_ONLY	Veterinary canine mast cell tumor TKI (Palladia); NOT a human drug
+tofacitinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved JAK1/3 inhibitor (Xeljanz)
+trametinib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved MEK1/2 inhibitor (Mekinist)
+tranylcypromine	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved CNS-penetrant MAO/KDM1A inhibitor (Parnate)
+trapidil	REJECTED_NON_SYSTEMIC_OR_NON_US	NON_US_ONLY	Non-US vasodilator (Japan/Europe only); NOT US FDA approved
+valproic-acid	ACTIVE_FDA_SYSTEMIC	ORAL_IV_SYSTEMIC	FDA approved CNS-penetrant anticonvulsant/HDACi (Depakote)
+vandetanib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved EGFR/VEGFR/RET inhibitor (Caprelsa)
+vemurafenib	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved BRAF inhibitor (Zelboraf)
+venetoclax	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved BCL-2 inhibitor (Venclexta)
+vorinostat	ACTIVE_FDA_SYSTEMIC	ORAL_SYSTEMIC	FDA approved HDAC inhibitor (Zolinza, CTCL)

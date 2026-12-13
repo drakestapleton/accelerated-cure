@@ -72,32 +72,34 @@ text t_m_m3   "M3_CUTSET_3DRUG"
 text t_m_mono "MONOTHERAPY_CTRL"
 text t_m_cmp  "CLINICAL_COMPARATOR"
 
-note 14 drugs referenced across the 9 M3 combinations, 3 monotherapies, and 2 clinical comparators
+note 14 drugs referenced across the 9 v2.1 ACTIVE_FDA_SYSTEMIC M3 combos, 3 monotherapies, and 2 comparators
 text dn0  "trametinib"
 text dn1  "romidepsin"
 text dn2  "ceritinib"
-text dn3  "podophyllotoxin"
-text dn4  "panobinostat"
+text dn3  "dasatinib"
+text dn4  "imatinib"
 text dn5  "belinostat"
-text dn6  "thiram"
-text dn7  "ruxolitinib"
-text dn8  "trapidil"
-text dn9  "copanlisib"
+text dn6  "axitinib"
+text dn7  "vorinostat"
+text dn8  "aspirin"
+text dn9  "everolimus"
 text dn10 "erlotinib"
 text dn11 "bortezomib"
 text dn12 "sirolimus"
-text dn13 "regorafenib"
+text dn13 "acetylcysteine"
 
-note ALMANAC mechanism-class anchor drugs (exact names in NCI-ALMANAC 105-drug table)
+note ALMANAC direct/mechanism anchor drugs (exact names in NCI-ALMANAC 105-drug table!)
 text an_rom "Romidepsin"
 text an_vor "Vorinostat"
-text an_rux "Ruxolitinib"
-text an_pac "Paclitaxel"
-text an_cri "Crizotinib"
+text an_axi "Axitinib"
+text an_das "Dasatinib"
+text an_ima "Imatinib"
 text an_erl "Erlotinib"
 text an_sir "Sirolimus"
+text an_eve "Everolimus"
+text an_cri "Crizotinib"
+text an_cel "Celecoxib"
 text an_bor "Bortezomib"
-text an_sor "Sorafenib"
 text an_vem "vemurafenib"
 
 text t_f_hdr  "# Accelerated Cure v2 CRIT-02 & CRIT-04: Outward-Rounded Q28 Continuous Hill-Flux Intervals, Real NCI-ALMANAC Antagonism & 3-Compartment Hypoxic PK (SPLIT_TRAIN=0 ONLY)\n\n"
@@ -650,8 +652,9 @@ fn load_vault_and_almanac to void
     i = add i 1
   end
 
-  note Map ALMANAC mechanism anchor indices (0=Romidepsin, 1=Vorinostat, 2=Ruxolitinib,
-  note 3=Paclitaxel, 4=Crizotinib, 5=Erlotinib, 6=Sirolimus, 7=Bortezomib, 8=Sorafenib, 9=Vemurafenib)
+  note Map ALMANAC direct/mechanism anchor indices:
+  note 0=Romidepsin, 1=Vorinostat, 2=Axitinib, 3=Dasatinib, 4=Imatinib, 5=Erlotinib,
+  note 6=Sirolimus, 7=Everolimus, 8=Crizotinib, 9=Celecoxib, 10=Bortezomib, 11=vemurafenib
   ai = ulong 0
   while lt ai adc bound 136
     np = add add off_adrug mul ai 64 24
@@ -661,13 +664,13 @@ fn load_vault_and_almanac to void
     if vbuf_starts_ci np view an_vor
       put g_ad_acls 1 int ai
     end
-    if vbuf_starts_ci np view an_rux
+    if vbuf_starts_ci np view an_axi
       put g_ad_acls 2 int ai
     end
-    if vbuf_starts_ci np view an_pac
+    if vbuf_starts_ci np view an_das
       put g_ad_acls 3 int ai
     end
-    if vbuf_starts_ci np view an_cri
+    if vbuf_starts_ci np view an_ima
       put g_ad_acls 4 int ai
     end
     if vbuf_starts_ci np view an_erl
@@ -676,14 +679,20 @@ fn load_vault_and_almanac to void
     if vbuf_starts_ci np view an_sir
       put g_ad_acls 6 int ai
     end
-    if vbuf_starts_ci np view an_bor
+    if vbuf_starts_ci np view an_eve
       put g_ad_acls 7 int ai
     end
-    if vbuf_starts_ci np view an_sor
+    if vbuf_starts_ci np view an_cri
       put g_ad_acls 8 int ai
     end
-    if vbuf_starts_ci np view an_vem
+    if vbuf_starts_ci np view an_cel
       put g_ad_acls 9 int ai
+    end
+    if vbuf_starts_ci np view an_bor
+      put g_ad_acls 10 int ai
+    end
+    if vbuf_starts_ci np view an_vem
+      put g_ad_acls 11 int ai
     end
     ai = add ai 1
   end
@@ -824,112 +833,113 @@ fn init_drugs_and_regimens to void
   put g_d_bbb 0  ulong 19442
   put g_d_bbb 1  ulong 26432
   put g_d_bbb 2  ulong 30692
-  put g_d_bbb 3  ulong 50899
-  put g_d_bbb 4  ulong 65536
+  put g_d_bbb 3  ulong 33641
+  put g_d_bbb 4  ulong 25777
   put g_d_bbb 5  ulong 63351
-  put g_d_bbb 6  ulong 60074
-  put g_d_bbb 7  ulong 63351
+  put g_d_bbb 6  ulong 57999
+  put g_d_bbb 7  ulong 65536
   put g_d_bbb 8  ulong 65536
-  put g_d_bbb 9  ulong 28835
+  put g_d_bbb 9  ulong 10922
   put g_d_bbb 10 ulong 57671
   put g_d_bbb 11 ulong 53302
   put g_d_bbb 12 ulong 10922
-  put g_d_bbb 13 ulong 47622
+  put g_d_bbb 13 ulong 65536
 
   note Real training-only cytotoxic kill potency proxy (Q28) calibrated from M2_TRAIN_MODEL.bin LFCs
   put g_d_pot 0  ulong 37580964
   put g_d_pot 1  ulong 48318382
   put g_d_pot 2  ulong 42949673
-  put g_d_pot 3  ulong 45634028
-  put g_d_pot 4  ulong 45634028
+  put g_d_pot 3  ulong 40265318
+  put g_d_pot 4  ulong 32212255
   put g_d_pot 5  ulong 40265318
-  put g_d_pot 6  ulong 37580964
-  put g_d_pot 7  ulong 29527900
-  put g_d_pot 8  ulong 32212255
-  put g_d_pot 9  ulong 40265318
+  put g_d_pot 6  ulong 34896609
+  put g_d_pot 7  ulong 39594230
+  put g_d_pot 8  ulong 33554432
+  put g_d_pot 9  ulong 32212255
   put g_d_pot 10 ulong 26843546
   put g_d_pot 11 ulong 45634028
-  put g_d_pot 12 ulong 34896609
-  put g_d_pot 13 ulong 26843546
+  put g_d_pot 12 ulong 37580964
+  put g_d_pot 13 ulong 29527900
 
-  note Mechanism-class anchor index into g_ad_acls (0=Rom, 1=Vor, 2=Rux, 3=Pac, 4=Cri, 5=Erl, 6=Sir, 7=Bor, 8=Sor, 9=Vem)
-  put g_d_acls 0  ulong 9
+  note ALMANAC direct/mechanism anchor index into g_ad_acls:
+  note 0=Rom, 1=Vor, 2=Axi, 3=Das, 4=Ima, 5=Erl, 6=Sir, 7=Eve, 8=Cri, 9=Cel, 10=Bor, 11=Vem
+  put g_d_acls 0  ulong 11
   put g_d_acls 1  ulong 0
-  put g_d_acls 2  ulong 4
+  put g_d_acls 2  ulong 8
   put g_d_acls 3  ulong 3
-  put g_d_acls 4  ulong 1
+  put g_d_acls 4  ulong 4
   put g_d_acls 5  ulong 1
-  put g_d_acls 6  ulong 8
-  put g_d_acls 7  ulong 2
-  put g_d_acls 8  ulong 8
-  put g_d_acls 9  ulong 6
+  put g_d_acls 6  ulong 2
+  put g_d_acls 7  ulong 1
+  put g_d_acls 8  ulong 9
+  put g_d_acls 9  ulong 7
   put g_d_acls 10 ulong 5
-  put g_d_acls 11 ulong 7
+  put g_d_acls 11 ulong 10
   put g_d_acls 12 ulong 6
-  put g_d_acls 13 ulong 8
+  put g_d_acls 13 ulong 9
 
-  note Regimens 0..8 = all 9 M3 winning FDA 3-drug combinations (3 PDAC, 3 GBM, 3 KRAS_NSCLC)
+  note Regimens 0..8 = all 9 v2.1 ACTIVE_FDA_SYSTEMIC M3 winning 3-drug combinations (3 PDAC, 3 GBM, 3 KRAS_NSCLC)
   note 0: PDAC trametinib + romidepsin + ceritinib
   put g_r_coh 0 ulong 0
   put g_r_mode 0 ulong 0
   put g_r_d1 0 ulong 0
   put g_r_d2 0 ulong 1
   put g_r_d3 0 ulong 2
-  note 1: PDAC trametinib + podophyllotoxin + romidepsin
+  note 1: PDAC trametinib + dasatinib + romidepsin
   put g_r_coh 1 ulong 0
   put g_r_mode 1 ulong 0
   put g_r_d1 1 ulong 0
   put g_r_d2 1 ulong 3
   put g_r_d3 1 ulong 1
-  note 2: PDAC panobinostat + trametinib + ceritinib
+  note 2: PDAC trametinib + romidepsin + imatinib
   put g_r_coh 2 ulong 0
   put g_r_mode 2 ulong 0
-  put g_r_d1 2 ulong 4
-  put g_r_d2 2 ulong 0
-  put g_r_d3 2 ulong 2
+  put g_r_d1 2 ulong 0
+  put g_r_d2 2 ulong 1
+  put g_r_d3 2 ulong 4
 
-  note 3: GBM belinostat + thiram + podophyllotoxin
+  note 3: GBM aspirin + belinostat + axitinib
   put g_r_coh 3 ulong 1
   put g_r_mode 3 ulong 0
-  put g_r_d1 3 ulong 5
-  put g_r_d2 3 ulong 6
-  put g_r_d3 3 ulong 3
-  note 4: GBM belinostat + podophyllotoxin + ruxolitinib
+  put g_r_d1 3 ulong 8
+  put g_r_d2 3 ulong 5
+  put g_r_d3 3 ulong 6
+  note 4: GBM aspirin + axitinib + vorinostat
   put g_r_coh 4 ulong 1
   put g_r_mode 4 ulong 0
-  put g_r_d1 4 ulong 5
-  put g_r_d2 4 ulong 3
+  put g_r_d1 4 ulong 8
+  put g_r_d2 4 ulong 6
   put g_r_d3 4 ulong 7
-  note 5: GBM belinostat + thiram + trapidil
+  note 5: GBM belinostat + axitinib + acetylcysteine
   put g_r_coh 5 ulong 1
   put g_r_mode 5 ulong 0
   put g_r_d1 5 ulong 5
   put g_r_d2 5 ulong 6
-  put g_r_d3 5 ulong 8
+  put g_r_d3 5 ulong 13
 
-  note 6: KRAS_NSCLC podophyllotoxin + romidepsin + copanlisib
+  note 6: KRAS_NSCLC romidepsin + sirolimus + ceritinib
   put g_r_coh 6 ulong 2
   put g_r_mode 6 ulong 0
-  put g_r_d1 6 ulong 3
-  put g_r_d2 6 ulong 1
-  put g_r_d3 6 ulong 9
-  note 7: KRAS_NSCLC romidepsin + ceritinib + copanlisib
+  put g_r_d1 6 ulong 1
+  put g_r_d2 6 ulong 12
+  put g_r_d3 6 ulong 2
+  note 7: KRAS_NSCLC aspirin + romidepsin + ceritinib
   put g_r_coh 7 ulong 2
   put g_r_mode 7 ulong 0
-  put g_r_d1 7 ulong 1
-  put g_r_d2 7 ulong 2
-  put g_r_d3 7 ulong 9
-  note 8: KRAS_NSCLC panobinostat + podophyllotoxin + copanlisib
+  put g_r_d1 7 ulong 8
+  put g_r_d2 7 ulong 1
+  put g_r_d3 7 ulong 2
+  note 8: KRAS_NSCLC everolimus + romidepsin + ceritinib
   put g_r_coh 8 ulong 2
   put g_r_mode 8 ulong 0
-  put g_r_d1 8 ulong 4
-  put g_r_d2 8 ulong 3
-  put g_r_d3 8 ulong 9
+  put g_r_d1 8 ulong 9
+  put g_r_d2 8 ulong 1
+  put g_r_d3 8 ulong 2
 
-  note Regimens 9..11 = single-agent monotherapy controls (PDAC, GBM, KRAS_NSCLC)
+  note Regimens 9..11 = single-agent systemic monotherapy controls (PDAC, GBM, KRAS_NSCLC)
   put g_r_coh 9 ulong 0
   put g_r_mode 9 ulong 1
-  put g_r_d1 9 ulong 4
+  put g_r_d1 9 ulong 0
   put g_r_d2 9 ulong 99
   put g_r_d3 9 ulong 99
 
@@ -941,7 +951,7 @@ fn init_drugs_and_regimens to void
 
   put g_r_coh 11 ulong 2
   put g_r_mode 11 ulong 1
-  put g_r_d1 11 ulong 0
+  put g_r_d1 11 ulong 2
   put g_r_d2 11 ulong 99
   put g_r_d3 11 ulong 99
 

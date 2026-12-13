@@ -52,21 +52,21 @@ text t_nl    "\n"
 text t_dash  "-"
 text t_comma ","
 
-note 16 audited small-molecule drugs (10 v1 M3 candidates + 6 clinical comparators)
+note 16 audited systemic FDA small-molecule drugs (11 v2.1 M3 systemic winners + 5 clinical comparators)
 text dn0  "trametinib"
 text dn1  "romidepsin"
 text dn2  "ceritinib"
-text dn3  "podophyllotoxin"
-text dn4  "panobinostat"
+text dn3  "dasatinib"
+text dn4  "imatinib"
 text dn5  "belinostat"
-text dn6  "thiram"
-text dn7  "ruxolitinib"
-text dn8  "trapidil"
-text dn9  "copanlisib"
+text dn6  "axitinib"
+text dn7  "vorinostat"
+text dn8  "aspirin"
+text dn9  "everolimus"
 text dn10 "erlotinib"
 text dn11 "bortezomib"
 text dn12 "lapatinib"
-text dn13 "lenvatinib"
+text dn13 "acetylcysteine"
 text dn14 "regorafenib"
 text dn15 "sirolimus"
 
@@ -88,7 +88,7 @@ text bg13 "TUBB"
 text bg14 "TOP2A"
 text bg15 "RPL5"
 
-text t_src_m3  "V1_M3_CANDIDATE"
+text t_src_m3  "V21_M3_SYSTEMIC"
 text t_src_cmp "CLINICAL_COMPARATOR"
 text t_ev_emp  "EMPIRICAL_BOUND"
 text t_and_unv "UNVERIFIED_HYPOTHESIS"
@@ -1917,9 +1917,9 @@ fn audit_prism_drug_selectivity to void
         is_pan = ulong 1
       end
     end
-    if eq is_pan 1
+  if eq is_pan 1
       risk = ulong 0
-      if lt ud 10
+      if or lt ud 10 or eq ud 13 eq ud 15
         pan_m3 = add pan_m3 1
       end
     else
@@ -2186,7 +2186,7 @@ fn write_selectivity_tsv to void
   while lt ud 16 bound 20
     ob_drug_name f ud
     ob_str f view t_tab
-    if lt ud 10
+    if or lt ud 10 or eq ud 13 eq ud 15
       ob_str f view t_src_m3
     else
       ob_str f view t_src_cmp

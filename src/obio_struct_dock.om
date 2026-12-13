@@ -59,15 +59,15 @@ text d_name1  "palbociclib"
 text d_name2  "trametinib"
 text d_name3  "ceritinib"
 text d_name4  "romidepsin"
-text d_name5  "panobinostat"
-text d_name6  "podophyllotoxin"
+text d_name5  "dasatinib"
+text d_name6  "imatinib"
 text d_name7  "belinostat"
-text d_name8  "thiram"
-text d_name9  "ruxolitinib"
-text d_name10 "trapidil"
-text d_name11 "copanlisib"
+text d_name8  "axitinib"
+text d_name9  "vorinostat"
+text d_name10 "aspirin"
+text d_name11 "everolimus"
 text d_name12 "lapatinib"
-text d_name13 "lenvatinib"
+text d_name13 "acetylcysteine"
 text d_name14 "regorafenib"
 text d_name15 "bortezomib"
 text d_name16 "sirolimus"
@@ -2065,24 +2065,24 @@ fn audit_all_m3_drugs fd int to void
   emit_drug_body fd view d_name3 2 view m_rtk
   emit_drug_prefix fd view c_pdac_ns view r_m3win
   emit_drug_body fd view d_name4 1 view m_size
+  emit_drug_prefix fd view c_pdac view r_m3win
+  emit_drug_body fd view d_name5 2 view m_rtk
   emit_drug_prefix fd view c_pdac_ns view r_m3win
-  emit_drug_body fd view d_name5 3 view m_size
-  emit_drug_prefix fd view c_all3 view r_m3win
-  emit_drug_body fd view d_name6 4 view m_size
+  emit_drug_body fd view d_name6 2 view m_rtk
   emit_drug_prefix fd view c_gbm view r_m3win
   emit_drug_body fd view d_name7 4 view m_size
   emit_drug_prefix fd view c_gbm view r_m3win
-  emit_drug_body fd view d_name8 2 view m_size
+  emit_drug_body fd view d_name8 2 view m_rtk
   emit_drug_prefix fd view c_gbm view r_m3win
-  emit_drug_body fd view d_name9 4 view m_kinase
-  emit_drug_prefix fd view c_gbm view r_m3win
-  emit_drug_body fd view d_name10 2 view m_rtk
+  emit_drug_body fd view d_name9 4 view m_size
+  emit_drug_prefix fd view c_all3 view r_m3win
+  emit_drug_body fd view d_name10 4 view m_size
   emit_drug_prefix fd view c_kns view r_m3win
-  emit_drug_body fd view d_name11 5 view m_kinase
+  emit_drug_body fd view d_name11 0 view m_macro
   emit_drug_prefix fd view c_cmp_gn view r_clincmp
   emit_drug_body fd view d_name12 2 view m_rtk
-  emit_drug_prefix fd view c_cmp_g view r_clincmp
-  emit_drug_body fd view d_name13 2 view m_rtk
+  emit_drug_prefix fd view c_gbm view r_m3win
+  emit_drug_body fd view d_name13 4 view m_size
   emit_drug_prefix fd view c_cmp_gp view r_clincmp
   emit_drug_body fd view d_name14 2 view m_rtk
   emit_drug_prefix fd view c_cmp_n view r_clincmp

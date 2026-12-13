@@ -27,46 +27,46 @@ text p_m3_tsv   "data/sealed/M3_ESCAPE_PROOFS.tsv"
 text p_m5a_tsv  "data/sealed/M5_STRUCT_DOCK.tsv"
 text p_out_tsv  "data/sealed/M5_CLINICAL_AUDIT.tsv"
 
-note 16 Primary ClinicalTrials.gov v2 JSON paths
+note 16 Primary ClinicalTrials.gov v2 JSON paths (100% ACTIVE_FDA_SYSTEMIC drugs)
 text p_ct0  "data/raw/ctgov_trametinib.json"
 text p_ct1  "data/raw/ctgov_romidepsin.json"
 text p_ct2  "data/raw/ctgov_ceritinib.json"
-text p_ct3  "data/raw/ctgov_podophyllotoxin.json"
-text p_ct4  "data/raw/ctgov_panobinostat.json"
+text p_ct3  "data/raw/ctgov_dasatinib.json"
+text p_ct4  "data/raw/ctgov_imatinib.json"
 text p_ct5  "data/raw/ctgov_belinostat.json"
-text p_ct6  "data/raw/ctgov_thiram.json"
-text p_ct7  "data/raw/ctgov_ruxolitinib.json"
-text p_ct8  "data/raw/ctgov_trapidil.json"
-text p_ct9  "data/raw/ctgov_copanlisib.json"
+text p_ct6  "data/raw/ctgov_axitinib.json"
+text p_ct7  "data/raw/ctgov_vorinostat.json"
+text p_ct8  "data/raw/ctgov_aspirin.json"
+text p_ct9  "data/raw/ctgov_everolimus.json"
 text p_ct10 "data/raw/ctgov_erlotinib.json"
 text p_ct11 "data/raw/ctgov_bortezomib.json"
 text p_ct12 "data/raw/ctgov_lapatinib.json"
-text p_ct13 "data/raw/ctgov_lenvatinib.json"
+text p_ct13 "data/raw/ctgov_acetylcysteine.json"
 text p_ct14 "data/raw/ctgov_regorafenib.json"
 text p_ct15 "data/raw/ctgov_sirolimus.json"
 
 note 10 Additional Multi-Cohort ClinicalTrials.gov v2 JSON paths
 text p_mc0 "data/raw/ctgov_erlotinib_pdac.json"
 text p_mc1 "data/raw/ctgov_regorafenib_pdac.json"
-text p_mc2 "data/raw/ctgov_podophyllotoxin_gbm.json"
+text p_mc2 "data/raw/ctgov_imatinib_gbm.json"
 text p_mc3 "data/raw/ctgov_erlotinib_gbm.json"
 text p_mc4 "data/raw/ctgov_sirolimus_gbm.json"
 text p_mc5 "data/raw/ctgov_romidepsin_nsclc.json"
 text p_mc6 "data/raw/ctgov_ceritinib_nsclc.json"
-text p_mc7 "data/raw/ctgov_podophyllotoxin_nsclc.json"
+text p_mc7 "data/raw/ctgov_aspirin_nsclc.json"
 text p_mc8 "data/raw/ctgov_panobinostat_nsclc.json"
 text p_mc9 "data/raw/ctgov_lapatinib_nsclc.json"
 
-note 12 Combination ClinicalTrials.gov v2 JSON paths
+note 12 Combination ClinicalTrials.gov v2 JSON paths (9 systemic M3 cut-sets + 3 comparators)
 text p_cc0  "data/raw/ctgov_combo_pdac_1.json"
-text p_cc1  "data/raw/ctgov_combo_pdac_2.json"
-text p_cc2  "data/raw/ctgov_combo_pdac_3.json"
-text p_cc3  "data/raw/ctgov_combo_gbm_1.json"
-text p_cc4  "data/raw/ctgov_combo_gbm_2.json"
-text p_cc5  "data/raw/ctgov_combo_gbm_3.json"
-text p_cc6  "data/raw/ctgov_combo_nsclc_1.json"
-text p_cc7  "data/raw/ctgov_combo_nsclc_2.json"
-text p_cc8  "data/raw/ctgov_combo_nsclc_3.json"
+text p_cc1  "data/raw/ctgov_combo_v21_pdac_2.json"
+text p_cc2  "data/raw/ctgov_combo_v21_pdac_3.json"
+text p_cc3  "data/raw/ctgov_combo_v21_gbm_1.json"
+text p_cc4  "data/raw/ctgov_combo_v21_gbm_3.json"
+text p_cc5  "data/raw/ctgov_combo_v21_gbm_3b.json"
+text p_cc6  "data/raw/ctgov_combo_v21_nsclc_1.json"
+text p_cc7  "data/raw/ctgov_combo_v21_nsclc_2.json"
+text p_cc8  "data/raw/ctgov_combo_v21_nsclc_3.json"
 text p_cc9  "data/raw/ctgov_combo_cmp_bortezomib_erlotinib_nsclc.json"
 text p_cc10 "data/raw/ctgov_combo_cmp_erlotinib_sirolimus_gbm.json"
 text p_cc11 "data/raw/ctgov_combo_cmp_lapatinib_sirolimus_nsclc.json"
@@ -75,35 +75,35 @@ note 16 OpenFDA FAERS JSON paths
 text p_fd0  "data/raw/openfda_trametinib.json"
 text p_fd1  "data/raw/openfda_romidepsin.json"
 text p_fd2  "data/raw/openfda_ceritinib.json"
-text p_fd3  "data/raw/openfda_podophyllotoxin.json"
-text p_fd4  "data/raw/openfda_panobinostat.json"
+text p_fd3  "data/raw/openfda_dasatinib.json"
+text p_fd4  "data/raw/openfda_imatinib.json"
 text p_fd5  "data/raw/openfda_belinostat.json"
-text p_fd6  "data/raw/openfda_thiram.json"
-text p_fd7  "data/raw/openfda_ruxolitinib.json"
-text p_fd8  "data/raw/openfda_trapidil.json"
-text p_fd9  "data/raw/openfda_copanlisib.json"
+text p_fd6  "data/raw/openfda_axitinib.json"
+text p_fd7  "data/raw/openfda_vorinostat.json"
+text p_fd8  "data/raw/openfda_aspirin.json"
+text p_fd9  "data/raw/openfda_everolimus.json"
 text p_fd10 "data/raw/openfda_erlotinib.json"
 text p_fd11 "data/raw/openfda_bortezomib.json"
 text p_fd12 "data/raw/openfda_lapatinib.json"
-text p_fd13 "data/raw/openfda_lenvatinib.json"
+text p_fd13 "data/raw/openfda_acetylcysteine.json"
 text p_fd14 "data/raw/openfda_regorafenib.json"
 text p_fd15 "data/raw/openfda_sirolimus.json"
 
-note 16 Drug names
+note 16 Drug names (100% ACTIVE_FDA_SYSTEMIC)
 text dn0  "trametinib"
 text dn1  "romidepsin"
 text dn2  "ceritinib"
-text dn3  "podophyllotoxin"
-text dn4  "panobinostat"
+text dn3  "dasatinib"
+text dn4  "imatinib"
 text dn5  "belinostat"
-text dn6  "thiram"
-text dn7  "ruxolitinib"
-text dn8  "trapidil"
-text dn9  "copanlisib"
+text dn6  "axitinib"
+text dn7  "vorinostat"
+text dn8  "aspirin"
+text dn9  "everolimus"
 text dn10 "erlotinib"
 text dn11 "bortezomib"
 text dn12 "lapatinib"
-text dn13 "lenvatinib"
+text dn13 "acetylcysteine"
 text dn14 "regorafenib"
 text dn15 "sirolimus"
 
@@ -1224,6 +1224,9 @@ fn lookup_m3_ctid coh ulong d1 ulong d2 ulong d3 ulong to ulong
         if eq d3 2
           ret ulong 0
         end
+        if eq d3 4
+          ret ulong 2
+        end
       end
       if eq d2 3
         if eq d3 1
@@ -1231,49 +1234,46 @@ fn lookup_m3_ctid coh ulong d1 ulong d2 ulong d3 ulong to ulong
         end
       end
     end
-    if eq d1 4
-      if eq d2 0
-        if eq d3 2
-          ret ulong 2
-        end
-      end
-    end
   end
   if eq coh 1
-    if eq d1 5
-      if eq d2 6
-        if eq d3 3
+    if eq d1 8
+      if eq d2 5
+        if eq d3 6
           ret ulong 3
         end
-        if eq d3 8
-          ret ulong 5
-        end
       end
-      if eq d2 3
+      if eq d2 6
         if eq d3 7
           ret ulong 4
         end
       end
     end
+    if eq d1 5
+      if eq d2 6
+        if eq d3 13
+          ret ulong 5
+        end
+      end
+    end
   end
   if eq coh 2
-    if eq d1 3
-      if eq d2 1
-        if eq d3 9
+    if eq d1 1
+      if eq d2 15
+        if eq d3 2
           ret ulong 6
         end
       end
     end
-    if eq d1 1
-      if eq d2 2
-        if eq d3 9
+    if eq d1 8
+      if eq d2 1
+        if eq d3 2
           ret ulong 7
         end
       end
     end
-    if eq d1 4
-      if eq d2 3
-        if eq d3 9
+    if eq d1 9
+      if eq d2 1
+        if eq d3 2
           ret ulong 8
         end
       end
@@ -1352,16 +1352,16 @@ fn maybe_add_m3 coh ulong d1 ulong d2 ulong d3 ulong ctid ulong to void
 end
 
 fn register_remaining_combos to void
-  note Ensure all 9 certified M3 cut-sets (PDAC 0..2, GBM 3..5, KRAS_NSCLC 6..8) are audited
+  note Ensure all 9 certified systemic M3 cut-sets (PDAC 0..2, GBM 3..5, KRAS_NSCLC 6..8) are audited
   maybe_add_m3 0 0 1 2 0
   maybe_add_m3 0 0 3 1 1
-  maybe_add_m3 0 4 0 2 2
-  maybe_add_m3 1 5 6 3 3
-  maybe_add_m3 1 5 3 7 4
-  maybe_add_m3 1 5 6 8 5
-  maybe_add_m3 2 3 1 9 6
-  maybe_add_m3 2 1 2 9 7
-  maybe_add_m3 2 4 3 9 8
+  maybe_add_m3 0 0 1 4 2
+  maybe_add_m3 1 8 5 6 3
+  maybe_add_m3 1 8 6 7 4
+  maybe_add_m3 1 5 6 13 5
+  maybe_add_m3 2 1 15 2 6
+  maybe_add_m3 2 8 1 2 7
+  maybe_add_m3 2 9 1 2 8
 
   note 7 Clinical Benchmark Comparators from the same 16 fetched drugs
   note ctid 9=bortezomib+erlotinib NSCLC, 10=erlotinib+sirolimus GBM, 11=lapatinib+sirolimus NSCLC
@@ -1378,8 +1378,8 @@ fn register_remaining_combos to void
   add_combo_b ci DRUG_NONE 10
   ci = add_combo_a 2 2 2 11 10
   add_combo_b ci DRUG_NONE 9
-  ci = add_combo_a 0 2 1 4 DRUG_NONE
-  add_combo_b ci DRUG_NONE 104
+  ci = add_combo_a 1 2 1 4 DRUG_NONE
+  add_combo_b ci DRUG_NONE 202
   ci = add_combo_a 2 2 2 12 15
   add_combo_b ci DRUG_NONE 11
 end
@@ -1429,7 +1429,7 @@ fn load_multicohort_ctgov to void
   parse_ctgov_path view p_mc1
   store_mc_ctgov 1 14 0
   parse_ctgov_path view p_mc2
-  store_mc_ctgov 2 3 1
+  store_mc_ctgov 2 4 1
   parse_ctgov_path view p_mc3
   store_mc_ctgov 3 10 1
   parse_ctgov_path view p_mc4
@@ -1439,9 +1439,9 @@ fn load_multicohort_ctgov to void
   parse_ctgov_path view p_mc6
   store_mc_ctgov 6 2 2
   parse_ctgov_path view p_mc7
-  store_mc_ctgov 7 3 2
+  store_mc_ctgov 7 8 2
   parse_ctgov_path view p_mc8
-  store_mc_ctgov 8 4 2
+  store_mc_ctgov 8 7 2
   parse_ctgov_path view p_mc9
   store_mc_ctgov 9 12 2
 end
