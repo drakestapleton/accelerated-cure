@@ -1,0 +1,94 @@
+# Lean 4 to Native Evidentia OMEV02 Cross-Engine Cutover Parity Receipt
+
+Timestamp (UTC): 2026-12-13T23:55:00Z
+Repository: accelerated-cure (omega-bio, base HEAD 0463b4d)
+Scope: Final side-by-side verification of proofs/OmegaBioEscape.lean (17 theorems) + proofs/OmegaBioV2Dual.lean (15 theorems) under Lean 4.36.0 vs proofs/OmegaBioLaws.evp + proofs/OmegaBioLaws.omev2 (32 migrated theorems, 231 total declarations, standalone Evidentia commit 61ed15d6327b) immediately prior to surgical Lean excision.
+
+## 1. Input Artifact SHA-256 Digests
+
+- `proofs/OmegaBioEscape.lean` (294 lines, retired post-capture): `8bd9c6fafae7922beb567f50be715e6f9abd972177ef422415355d0f122161b6`
+- `proofs/OmegaBioV2Dual.lean` (45 lines, retired post-capture): `fbc4e125b93d71d818f37a9e9662a2b68c645fe2edf212a74b0fe9c5b849a720`
+- `proofs/OmegaBioLaws.evp` (2712 lines, 150401 bytes): `8f908daf0e2eec78924c56d8833c00f7386bb21161b06b1bfc5e73ef2f6fb5dd`
+- `proofs/OmegaBioLaws.omev2` (1017536 bytes, 231 declarations): `0ceaf306f4c1be488d2c327425670e1f13bc4dfa89bb90edc70172d67042dcb0`
+- `proofs/correspondence_manifest.tsv` (32 theorem rows): `a796dd18420148e856c7380afd72d8e5446441271d6f992bfab4db4e04d33659`
+- `proofs/evid.manifest`: `adf80c12fdecb3a5f7e19a2ec3ee2052a67d7ea3c6272c476caf862bd533cb4c`
+- `proofs/adversarial/spoof_nat.evp`: `8b45bab98271664ec479346fa1de62adae2f99fec61d89e3a8bdf2ab54db43a6`
+- `proofs/adversarial/inject_axiom.evp`: `57091230ddb4622992ea18b5ffc1aa969c6172d8c2ad2fa374e7c350347325ef`
+- `proofs/adversarial/wrong_prop.evp`: `24309ce304eb968a780dca0e4657b6b6797315d8efe1dd915c0294e9c958d087`
+- Standalone `evidentia_kernel_v2` (Linux aarch64, commit `61ed15d6327b`): `a660e71cdff2f96a90afdcac826ab643e9eb45d270e970b9facb5808020f60dc`
+- Standalone `evidentia_store` (Linux aarch64, commit `61ed15d6327b`): `f82d0e926b79bbbd3637d01c61d7e3464dbdd94f1900b74b78cfc57448889049`
+
+## 2. Side A: Legacy Lean 4.36.0 Pre-Excision Run
+
+Version: Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Commands:
+- `lean -DwarningAsError=true proofs/OmegaBioEscape.lean` -> Exit code `0` (`17` theorems: `10` positive + `7` broken-model negative controls `neg_ctrl_01..07`)
+- `lean -DwarningAsError=true proofs/OmegaBioV2Dual.lean` -> Exit code `0` (`15` theorems: `10` positive + `5` broken-model negative controls `neg_*`)
+Audit counters: `theorem_declarations=32 (20 positive + 12 broken-model negative controls)`, `sorry_count=0`, `native_decide_count=0`, `warnings=0`, `axioms=[propext, Quot.sound]`
+
+Observed `#print axioms` output (`OmegaBioEscape.lean`):
+```text
+'OmegaBioEscape.cutset_blocks_all_survival_paths' does not depend on any axioms
+'OmegaBioEscape.pair_cutset_escape_closure' depends on axioms: [propext]
+'OmegaBioEscape.normal_cell_sparing' does not depend on any axioms
+'OmegaBioEscape.tumor_cell_targeted' does not depend on any axioms
+'OmegaBioEscape.gbm_bbb_and_toxicity_soundness' depends on axioms: [propext, Quot.sound]
+'OmegaBioEscape.attractor_lyapunov_one_step' depends on axioms: [propext, Quot.sound]
+'OmegaBioEscape.attractor_finite_basin_exit' depends on axioms: [propext, Quot.sound]
+'OmegaBioEscape.adaptive_containment_beats_mtd' depends on axioms: [propext, Quot.sound]
+'OmegaBioEscape.adaptive_resistant_arrest' depends on axioms: [propext, Quot.sound]
+'OmegaBioEscape.collateral_sensitivity_cycle_contraction' depends on axioms: [propext, Quot.sound]
+'OmegaBioEscape.neg_ctrl_01_single_pathway_escape' does not depend on any axioms
+'OmegaBioEscape.neg_ctrl_02_drop_one_drug_breaks_closure' does not depend on any axioms
+'OmegaBioEscape.neg_ctrl_03_unselective_drug_harms_normal' does not depend on any axioms
+'OmegaBioEscape.neg_ctrl_04_bbb_violation_fails_cns_delivery' depends on axioms: [propext, Quot.sound]
+'OmegaBioEscape.neg_ctrl_05_toxic_overlap_exceeds_ceiling' depends on axioms: [propext, Quot.sound]
+'OmegaBioEscape.neg_ctrl_06_weak_reprogramming_stays_trapped' depends on axioms: [propext]
+'OmegaBioEscape.neg_ctrl_07_cross_resistance_breaks_cycling' depends on axioms: [propext, Quot.sound]
+```
+
+Observed `#print axioms` output (`OmegaBioV2Dual.lean`):
+```text
+'OmegaBioV2Dual.and_gate_spares_healthy' does not depend on any axioms
+'OmegaBioV2Dual.small_mol_exposes_healthy' does not depend on any axioms
+'OmegaBioV2Dual.empirical_selectivity_margin' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.neg_pan_essential_sparing' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.open_world_bypass_incomplete' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.open_world_module_reduces_res' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.neg_closed_world_refuted' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.hill_flux_contraction_margin' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.hill_leak_flux_margin' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.interval_crossing_inconclusive' does not depend on any axioms
+'OmegaBioV2Dual.neg_interval_cross_refutes' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.adaptive_bounded_mutation' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.neg_unbounded_mutation_esc' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.hypoxic_pk_antagonism_floor' depends on axioms: [propext, Quot.sound]
+'OmegaBioV2Dual.neg_hypoxic_underdose_refuted' depends on axioms: [propext, Quot.sound]
+```
+
+## 3. Side B: Standalone Native Evidentia OMEV02 (Zero-Lean, Zero-Axiom)
+
+Commands:
+- `evidentia_store author proofs/OmegaBioLaws.evp proofs/OmegaBioLaws.omev2`
+- `env -i PATH=/usr/bin:/bin evidentia_kernel_v2 --verify-v2 proofs/OmegaBioLaws.omev2 --no-axioms --require-root fdb6cece2440a310017fbc3b26acfb5a7c6e6654660dc3450bce3541f7d0c01e`
+
+Observed output:
+```text
+OMEV02_ENCODED_UNCHECKED decls=231 goals=0 replacements=0
+OMEV02_KERNEL_V2_PASS profile=1 decls=231 slab_merkle_root=fdb6cece2440a310017fbc3b26acfb5a7c6e6654660dc3450bce3541f7d0c01e payload_sha256=796980ab65b6ecd55b217885521d39468966d6b8bab1aec74e4e40724484e40c kernel_sha256=a660e71cdff2f96a90afdcac826ab643e9eb45d270e970b9facb5808020f60dc io_mode=mapnew axiom_mask=0 declared_axioms=NONE
+```
+
+Axiom reduction achieved by constructive signed-integer difference pairs `Z = Nat x Nat`:
+- Legacy Lean 4.36.0 required `[propext, Quot.sound]` across 24 of 32 theorems.
+- Native Evidentia OMEV02 achieves `axiom_mask=0`, `declared_axioms=NONE` across all 32 migrated theorems (231 total declarations) with zero weakening.
+
+## 4. Adversarial & Tamper Negative Controls
+
+- `proofs/adversarial/spoof_nat.evp`: `evidentia_store author` rc=`0`, `evidentia_kernel_v2 --verify-v2 --no-axioms` rc=`75` (`K_ERR_TYPE`, PASS).
+- `proofs/adversarial/inject_axiom.evp`: `evidentia_store author` rc=`85` (rejected fail-closed at author, PASS).
+- `proofs/adversarial/wrong_prop.evp`: `evidentia_store author` rc=`0`, `evidentia_kernel_v2 --verify-v2 --no-axioms` rc=`76` (`K_ERR_DEFEQ`, PASS).
+- 1-bit flip in `proofs/OmegaBioLaws.omev2` (byte offset 200): `evidentia_kernel_v2 --verify-v2 --no-axioms --require-root ...` rc=`74` (`K_ERR_CORRUPT`, PASS).
+
+## 5. Disposition
+
+Pre-excision parity verified 32/32 (17/17 `OmegaBioEscape` + 15/15 `OmegaBioV2Dual`) with exact goal type digests recorded in `proofs/correspondence_manifest.tsv`. Legacy `.lean` files (`proofs/OmegaBioEscape.lean`, `proofs/OmegaBioV2Dual.lean`) are excised following this capture. Historical `OMEV01` empirical certificates (`data/sealed/*.omec`) remain bound to patched `evidentia_kernel` (`0e664d3d3f6fd46e84827787ae446e7ca0c2f436aebf121c8f967574a6057cc8`) without invoking Lean.

@@ -27,7 +27,7 @@ const ERR_CHAIN_BREAK  ulong 65
 const ERR_UNSEALED_PUB ulong 66
 
 const CLAIMS_TOTAL     ulong 10
-const EVIDENCE_TOTAL   ulong 36
+const EVIDENCE_TOTAL   ulong 39
 const NEG_CTRL_TOTAL   ulong 15
 
 note CLI flags and paths
@@ -85,18 +85,22 @@ text f_s7_0            "src/obio_ingest.om"
 text f_s7_1            "src/obio_neon_screen.om"
 text f_s7_2            "src/obio_gb10_screen.om"
 
-note S8: Lean 4.36.0 formal oncology control proof
-text f_s8_0            "proofs/OmegaBioEscape.lean"
+note S8: Native zero-axiom OMEV02 formal oncology proof suite (zero Lean)
+text f_s8_0            "proofs/OmegaBioLaws.evp"
+text f_s8_1            "proofs/OmegaBioLaws.omev2"
+text f_s8_2            "proofs/evid.manifest"
+text f_s8_3            "proofs/correspondence_manifest.tsv"
 
 note S9: Open-source license and trademark notice
 text f_s9_0            "LICENSE"
 text f_s9_1            "NOTICE"
 
-note Lean hygiene scan tokens
+note Native OMEV02 proof hygiene scan tokens
 text tok_theorem       "theorem "
 text tok_sorry         "sorry"
 text tok_nd            "native_decide"
 text tok_axiom         "axiom"
+text tok_postulate     "postulate"
 
 note Output labels
 text s_magic           "OMSC01"
@@ -111,9 +115,9 @@ text s_k_path          "capsule_path="
 text s_k_bytes         "capsule_bytes=672\n"
 text s_k_files         "files_hashed="
 text s_k_ebytes        "total_evidence_bytes="
-text s_k_lthm          "lean_theorems="
-text s_k_lsor          "lean_sorry="
-text s_k_lnd           "lean_native_decide="
+text s_k_lthm          "omev02_theorems="
+text s_k_lsor          "omev02_sorry="
+text s_k_lnd           "omev02_native_decide="
 text s_k_rt            "redteam_controls=6/6\n"
 text s_k_x0            "omh08_x0=0x"
 text s_k_root          "root_digest=0x"
@@ -122,7 +126,7 @@ text s_nl              "\n"
 note Global buffers (zero dynamic allocation)
 global g_cap           uchar 672
 global g_cap_bak       uchar 672
-global g_io            uchar 65536
+global g_io            uchar 262144
 global g_obuf          uchar 4096
 global g_olen          ulong 1
 global g_arg1          uchar 256
@@ -426,7 +430,7 @@ fn io_tok_match pos ulong n ulong pat view uchar * to bool
   ret true
 end
 
-note Live Lean 4.36.0 source hygiene audit outside block/line comments
+note Live Native OMEV02 (.evp) source hygiene audit outside ';' line comments
 fn audit_lean_file to ulong
   fd = fopen f_s8_0 0 len f_s8_0 0 0
   if lt fd long 0
@@ -434,11 +438,11 @@ fn audit_lean_file to ulong
   end
   n = ulong 0
   done = ulong 0
-  while eq done 0 bound 64
-    if ge n 65536
+  while eq done 0 bound 256
+    if ge n 262144
       done = ulong 1
     else
-      k = read int fd g_io n sub 65536 n
+      k = read int fd g_io n sub 262144 n
       if le k long 0
         done = ulong 1
       else
@@ -447,10 +451,9 @@ fn audit_lean_file to ulong
     end
   end
   c = fclose int fd
-  if eq n 0
+  if or eq n 0 ge n 262144
     ret ERR_LEAN_HYGIENE
   end
-  bdepth = ulong 0
   lcmt = ulong 0
   lstart = ulong 1
   thms = ulong 0
@@ -458,30 +461,8 @@ fn audit_lean_file to ulong
   nds = ulong 0
   axb = ulong 0
   i = ulong 0
-  while lt i n bound 65536
+  while lt i n bound 262144
     ch = get g_io i
-    if gt bdepth 0
-      nxt = ulong 0
-      if lt add i 1 n
-        nxt = ulong get g_io add i 1
-      end
-      if eq ch uchar 47
-        if eq nxt 45
-          bdepth = add bdepth 1
-          i = add i 2
-          continue
-        end
-      end
-      if eq ch uchar 45
-        if eq nxt 47
-          bdepth = sub bdepth 1
-          i = add i 2
-          continue
-        end
-      end
-      i = add i 1
-      continue
-    end
     if eq lcmt 1
       if eq ch uchar 10
         lcmt = ulong 0
@@ -490,23 +471,10 @@ fn audit_lean_file to ulong
       i = add i 1
       continue
     end
-    nxt2 = ulong 0
-    if lt add i 1 n
-      nxt2 = ulong get g_io add i 1
-    end
-    if eq ch uchar 47
-      if eq nxt2 45
-        bdepth = ulong 1
-        i = add i 2
-        continue
-      end
-    end
-    if eq ch uchar 45
-      if eq nxt2 45
-        lcmt = ulong 1
-        i = add i 2
-        continue
-      end
+    if eq ch uchar 59
+      lcmt = ulong 1
+      i = add i 1
+      continue
     end
     if eq lstart 1
       if io_match_at i n view tok_theorem
@@ -523,6 +491,9 @@ fn audit_lean_file to ulong
       if io_tok_match i n view tok_axiom
         axb = add axb 1
       end
+      if io_tok_match i n view tok_postulate
+        axb = add axb 1
+      end
     end
     if eq ch uchar 10
       lstart = ulong 1
@@ -535,7 +506,7 @@ fn audit_lean_file to ulong
   put g_meta 4 sors
   put g_meta 5 nds
   put g_meta 6 axb
-  if eq thms 0
+  if lt thms 32
     ret ERR_LEAN_HYGIENE
   end
   if gt sors 0
@@ -682,6 +653,15 @@ fn hash_stages_7_to_9 to ulong
 
   stage_begin ulong 0x4f42494f53380009
   if ne hash_file view f_s8_0 1 ERR_OK
+    ret ERR_IO
+  end
+  if ne hash_file view f_s8_1 1 ERR_OK
+    ret ERR_IO
+  end
+  if ne hash_file view f_s8_2 1 ERR_OK
+    ret ERR_IO
+  end
+  if ne hash_file view f_s8_3 1 ERR_OK
     ret ERR_IO
   end
   stage_commit 8

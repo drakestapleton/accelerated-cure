@@ -1,54 +1,56 @@
 # Accelerated Cure
 
-**Open, formally verified, bare-silicon cancer cure research in Pure Seeded Omega (`OM-2`), Omega Evidentia (`OMEV01`/`OMEC01`), and Lean 4.**
+Accelerated Cure is a retrospective cancer research project built with Pure Seeded Omega (`OM-2`) and standalone zero-axiom Omega Evidentia (`OMEV02`, commit `61ed15d6327b`). The repository contains a [study protocol](specs/OBIO_PROTOCOL_V1.md), [archived scores](data/sealed/M4_TURING_SCORES.tsv), zero-Lean native `OMEV02` model proofs (`proofs/OmegaBioLaws.evp` -> `proofs/OmegaBioLaws.omev2`), patched conditional `OMEC01` certificates, and the five-source `OBIO02` data hygiene snapshot. See the [founding charter](MISSION.md) for the research goals.
 
-## What This Unlocks
+## What the evidence supports
 
-Most preclinical cancer discoveries fail when they reach a wet lab or clinical trial because of subtle data leakage, single-target pathway bypass, binary toy models, and unverified pipelines. **Accelerated Cure** works like an open wind tunnel for cancer therapy combinations: it ingests real public human cancer genetics, CRISPR knockouts, RNA expression, and drug-combination screens into a leak-proof binary vault, screens multi-target cut-sets and cell-state reprogramming perturbations on bare-metal DGX Spark Blackwell GB10 silicon, verifies escape-closure, continuous Hill-flux intervals, open-world co-essential modules, and lineage-selectivity bounds via **Omega Evidentia** (`OMEV01` + `OMEC01` 3-axis certificates) dual-checked against Lean 4, scores hypotheses once on cryptographically sealed unseen lab outcomes in Turings, and publishes free-to-view, wet-lab-ready validation dossiers for humanity.
+The [December 13 audit](AUDIT.md) reproduced all nine saved score rows. **The only positive gain came from the broader PRISM analysis.** Both reported rules lost to the empirical baseline on the narrower group named in the protocol. The saved tables do not report all the planned baseline comparisons.
 
-Read our full founding charter in [MISSION.md](MISSION.md).
+| Archived evaluation | Observations | Gain in Turings |
+|---|---:|---:|
+| T1, ALMANAC | 115,829 | -1,259.64 |
+| T2A, broader PRISM group | 587,537 | +29,457.69 |
+| T2B, anchor group with the group-specific rule | 95,066 | -284,492.61 |
+| T2B, same group with the broader rule | 95,066 | -59,558.47 |
 
-## Honest Scope & Scientific Boundary
+These rows overlap. The counts refer to observations, and the gains include the reported model description costs. OBIO02 did not produce these historical scores.
 
-Formal proofs in this repository certify mathematical safety, escape-closure, outward-rounded interval contraction, and bounded-mutation stability invariants inside explicit biological models grounded in real public human cancer data. Computational proofs and sealed retrospective benchmarks do not replace wet-lab assays or clinical trials. Under Accelerated Cure v2, all 5 core scientific critiques (`CRIT-01` through `CRIT-05` in [specs/CRITIQUES_V2.tsv](specs/CRITIQUES_V2.tsv)) are registered with explicit empirical boundaries and all 5 remain `OPEN_WETLAB_PREREQUISITE`, so every Evidentia `OMEC01` certificate carries `conditional=CONDITIONAL` until wet-lab validation completes. Negative and inconclusive findings (including hypoxic-core PK failure and threshold-crossing intervals) are preserved as first-class `CONTRADICTED` and `INCONCLUSIVE` Evidentia certificates.
+The [proof replay](docs/evidence/VERIFIER_REPLAY.md) verified eight conditional `OMEC01` certificates with the patched `OMEV01` verifier (`0e664d3d...`). Five bind to the historical `OMEV01` model proof (`data/sealed/v2_core.omev`). Three cover saved benchmark results without a kernel proof. All 32 model theorems (17 from `OmegaBioEscape` + 15 from `OmegaBioV2Dual`, including all 12 broken-model negative controls) now live in native zero-axiom `OMEV02` ([OmegaBioLaws.evp](proofs/OmegaBioLaws.evp), [correspondence_manifest.tsv](proofs/correspondence_manifest.tsv), [cutover parity receipt](docs/evidence/lean_to_evidentia_cutover_parity.txt)), verified zero-Lean by standalone `evidentia_kernel_v2` (`61ed15d6327b`, `axiom_mask=0`, `declared_axioms=NONE`, root `fdb6cece2440a310017fbc3b26acfb5a7c6e6654660dc3450bce3541f7d0c01e`). All five [scientific critiques](specs/CRITIQUES_V2.tsv) remain open. The proofs establish consequences of the stated assumptions. Clinical benefit, safety and experimental replication remain unestablished.
 
-## Anchor Cancer Frontiers (Real Public Experimental Datasets)
-
-| Disease Target | Primary Biological Failure Mode | Ground-Truth Datasets (Pinned SHA-256) |
-|---|---|---|
-| **Pancreatic Ductal Adenocarcinoma (PDAC)** | `KRAS`/`TP53`/`CDKN2A`/`SMAD4` bypass loops, autophagy survival, desmoplastic resistance | Broad DepMap 24Q4 (CRISPR, Mutations, RNA-seq), Broad PRISM 19Q4, ChEMBL, Open Targets, ClinicalTrials.gov, OpenFDA, RCSB PDB (`7RPZ`, `5EHR`) |
-| **Glioblastoma (GBM)** | `EGFR`/`PDGFRA`/`MET` receptor co-activation, `PTEN`/`PI3K` escape, `SOX2`/`OLIG2` stem-cell attractor, blood-brain barrier | Broad DepMap 24Q4, Broad PRISM 19Q4, NIH NCI-ALMANAC CNS panel, ChEMBL, Open Targets, ClinicalTrials.gov, OpenFDA, RCSB PDB (`4HJO`, `5L2I`) |
-| **KRAS-Mutant Lung Cancer (NSCLC)** | `KRAS G12C/D/V` + `SHP2`/`SOS1`/`EGFR` reactivation, `STK11`/`KEAP1` metabolic stress, mitotic escape | Broad DepMap 24Q4, Broad PRISM 19Q4, NIH NCI-ALMANAC NSCLC panel, ChEMBL, Open Targets, ClinicalTrials.gov, OpenFDA, RCSB PDB (`6OIM`, `6GUE` CDK2/Cyclin A) |
-
-## Milestone Status (v1: Effect 100% (6 of 6) + v2 Omega Evidentia: PASS)
-
-Defaults: `FULL_WORKLOAD_GPU_PASS`, `workload_kind=gemm`, `payload_bytes=524288`, `gemm_shape=8192x64B_NVFP4_E2M1_OMMA_SF_SP_168128`, `NVIDIA_MODS=0`, `XID_DELTA=0`.
-Lean 4 Audit Metadata: `sorry_count: 0`, `native_decide_count: 0`, `axioms: [propext, Quot.sound]`, `broken-model negative controls: 14 refuted` (7 in `OmegaBioEscape.lean` + 7 in `OmegaBioV2Dual.lean` + `--neg-flip-ge-gt` `rc=81`).
-
-| Release / Milestone | Scope | Status |
-|---|---|---|
-| **v1 M1** | Open Charter, Real Public Cancer Data Vault (`OBIO01`), Patient-Disjoint Frozen Sealed Holdout | `PASS` ([M1 Receipt](docs/evidence/M1_VAULT_RECEIPT.md)) |
-| **v1 M2** | Bare-Silicon 48-SM GB10 (VFIO IPC, `983.96 TFLOP/s`, `0` parity diffs, `XID_DELTA=0`) + 20-Core Grace NEON Screener | `FULL_WORKLOAD_GPU_PASS` ([M2 Receipt](docs/evidence/M2_GB10_SCREEN_RECEIPT.md)) |
-| **v1 M3** | Pure-OM-2 CDCL+DRAT Escape-Closed Combo Synthesis (Under Modeled Bypass Graph, `9/9` `ACTIVE_FDA_SYSTEMIC` Human Triplets, `--neg-non-systemic` `rc=76`), Adaptive Control & Lean 4.36.0 Proofs (`17` theorems, `7/7` broken-model negative controls refuted) | `PASS` ([M3 Receipt](docs/evidence/M3_ESCAPE_PROOF_RECEIPT.md), [Systemic Whitelist](specs/FDA_SYSTEMIC_HUMAN_WHITELIST.tsv)) |
-| **v1 M4** | Single-Shot Sealed Turing Gain Benchmark (`T2A = +29,457.69` Turings, `6.59x` Active vs Random IG speedup, `7/7` controls) | `PASS` ([M4 Receipt](docs/evidence/M4_TURING_SEALED_RECEIPT.md)) |
-| **v1 M5** | 3D RCSB PDB Pocket Audit (`6/6`), ClinicalTrials.gov v2 + OpenFDA Autopsy (`79/79` JSONs, `4/4` neg controls) & Wet-Lab Dossier | `PASS` ([M5 Receipt](docs/evidence/M5_STRUCT_CLINICAL_RECEIPT.md), [Wet-Lab Dossier](docs/WETLAB_PROTOCOL_DOSSIER.md)) |
-| **v1 M6** | 672-byte `OMSC01` Proof Capsule (`omh08_x0=0x502038922fddaee6`), Master Audit Gate (`scripts/gate_all.sh`), `SHA256SUMS.txt` & Public Release | `PASS` ([Master Receipt](docs/evidence/OMEGA_BIO_MASTER_RECEIPT.md)) |
-| **v2.1.0 (Omega Evidentia + Systemic FDA)** | Zero-fork external `omega-evidentia` verification (`specs/accelerated_cure_v2.espec` `15/15` `DUAL_VERIFIED`, `--neg-flip-ge-gt` `rc=81`), hard `ROUTE_SYSTEMIC_HUMAN` filter (`62` `ACTIVE_FDA_SYSTEMIC`, `2` withdrawn, `20` non-systemic/non-US rejected, `--neg-non-systemic` `rc=76`), `CRIT-01..05` open-world DepMap modules (`17,916` genes, `holdout_touched=0`), pan-essential selectivity audit (`5` v2.1 M3 systemic drugs flagged collateral-high), continuous Q28 Hill-flux intervals (`2/9` vascular interval-crossing forced `INCONCLUSIVE`), `189,114` ALMANAC train antagonism + 3-compartment hypoxic PK audit (`CONTRADICTED`), bounded-mutation adaptive steering (`246.3x` lower upper bound vs MTD), `8/8` `OMEC01` certificates (`conditional=CONDITIONAL`), live dataset-swap isolation (`rc=74` vs kernel `rc=0`) | `PASS` ([v2 Evidentia Receipt](docs/evidence/V2_EVIDENTIA_BENCHMARK_RECEIPT.md), [Critiques Registry](specs/CRITIQUES_V2.tsv)) |
-
-## Reproducible Verification
+## Reproduce the checks
 
 ```sh
-# Run the complete end-to-end v1 (M1-M6) + v2 (Omega Evidentia) audit gate
-bash scripts/gate_all.sh
+# Check archived scores, proofs, certificates, receipts and checksums on the pinned host.
+bash scripts/gate_all.sh --audit-only
 
-# Verify repository integrity manifests
-sha256sum -c SHA256SUMS.txt
-sha256sum -c docs/evidence/SHA256SUMS.txt
+# Check tracked files alone with GNU coreutils.
+sha256sum --strict --check SHA256SUMS.txt
+sha256sum --strict --check docs/evidence/SHA256SUMS.txt
 ```
+
+The archive check uses the [pinned AArch64 toolchain](TOOLCHAIN_PIN.sha256), the external [Evidentia tools](docs/evidence/VERIFIER_REPLAY.md), the Omega harness scorer and receipt linter. It works without raw data, a model run or GPU access. It checks a local OBIO02 binary when present and reports `NOT_RUN` when absent.
+
+The separate [B1 test](tests/test_b1.sh) requires the pinned input cache and v1 holdout files. It regenerates the vault and two TSV files. Use a disposable checkout for this test and for the original workload gate. Running `scripts/gate_all.sh` without arguments executes the historical v1/v2 workloads, including hardware operations, and can rewrite outputs.
+
+## Evidence index
+
+| Area | Record |
+|---|---|
+| M1 data partition | [Vault receipt](docs/evidence/M1_VAULT_RECEIPT.md) and [frozen hashes](data/sealed/HOLDOUT_COMMITMENT.sha256) |
+| M2 hardware run | [Historical measurement](docs/evidence/M2_GB10_SCREEN_RECEIPT.md) |
+| M3 model assumptions | [Proof receipt](docs/evidence/M3_ESCAPE_PROOF_RECEIPT.md) and [input whitelist](specs/FDA_SYSTEMIC_HUMAN_WHITELIST.tsv) |
+| M4 scoring | [Historical receipt](docs/evidence/M4_TURING_SEALED_RECEIPT.md) and [scope corrections](AUDIT.md) |
+| M5 source review | [Historical receipt](docs/evidence/M5_STRUCT_CLINICAL_RECEIPT.md) and [proposed validation dossier](docs/WETLAB_PROTOCOL_DOSSIER.md) |
+| M6 v1 capsule | [Master receipt](docs/evidence/OMEGA_BIO_MASTER_RECEIPT.md) |
+| v2 certificates | [Historical receipt](docs/evidence/V2_EVIDENTIA_BENCHMARK_RECEIPT.md) and [current verifier bindings](docs/evidence/VERIFIER_REPLAY.md) |
+| Native OMEV02 proofs | [OmegaBioLaws.evp](proofs/OmegaBioLaws.evp), [evid.manifest](proofs/evid.manifest), [correspondence_manifest.tsv](proofs/correspondence_manifest.tsv), and [cutover parity receipt](docs/evidence/lean_to_evidentia_cutover_parity.txt) |
+| B1 data integrity | [OBIO02 format](specs/OBIO02_HYGIENE_SPEC.md) and [replay receipt](docs/evidence/B1_OBIO02_INGEST_RECEIPT.md) |
+
+Native `OMEV02` verification metadata (`proofs/OmegaBioLaws.omev2`, `231` declarations, `32/32` migrated oncology & dual theorems): `axiom_mask=0`, `declared_axioms=NONE`, `sorry_count: 0`, `native_decide_count: 0`, `broken_model_controls: 12/12 refuted`, `adversarial_and_tamper_controls: 4/4 rejected` (`spoof_nat rc=75`, `inject_axiom rc=85`, `wrong_prop rc=76`, `1-bit slab tamper rc=74`), zero `.lean` files in repository. Pre-excision Lean 4.36.0 parity (`sorry_count: 0`, `native_decide_count: 0`, `axioms: [propext, Quot.sound]`) is archived in [lean_to_evidentia_cutover_parity.txt](docs/evidence/lean_to_evidentia_cutover_parity.txt). Re-sealed 672-byte `OMSC01` capsule: `omh08_x0=0x727da75fc5004159`, `root_digest=0xa3037d0c770c289b`.
 
 ## Public Repositories
 
-- **Canonical Interplane Mirror (`git clone`):** https://interplane.io/drakestapleton/accelerated-cure.git/info/refs
+- [Canonical Interplane repository](https://interplane.io/drakestapleton/accelerated-cure)
 - **GitHub Mirror:** https://github.com/drakestapleton/accelerated-cure
 - **Verification Engine (`omega-evidentia`):** https://github.com/drakestapleton/omega-evidentia
 

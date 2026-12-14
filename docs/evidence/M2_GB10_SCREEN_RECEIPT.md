@@ -4,7 +4,7 @@
 - **Date:** 2026-12-12
 - **Author:** M. Drake Stapleton (`ORCID 0009-0002-6890-7111`)
 - **Hardware Executed:** NVIDIA DGX Spark Grace-Blackwell GB10 (`48` SM121 SMs, `384` warps, `20` Grace ARMv9 cores `10x X925 + 10x A725`, `32 GiB` VFIO coherent arena)
-- **Driver / Scope:** Zero-CUDA VFIO IPC (`/tmp/omega_vfio_kern.shm`, `NVIDIA_MODS=0`, `XID_DELTA=0`, `fault=0x00000000`, `scope=FULL_WORKLOAD_GPU_PASS`)
+- **Driver / Scope:** Zero-CUDA VFIO IPC (`/tmp/omega_vfio_kern.shm`, `NVIDIA_MODS=0`, `XID_DELTA=0`, `fault=0x00000000`, `scope=FULL_WORKLOAD_GPU_PASS`, `workload_kind=gemm`, `payload_bytes=524288`, `gemm_shape=8192x64B_NVFP4_E2M1_OMMA_SF_SP_168128`)
 - **Anti-Leakage Invariant:** `holdout_touched=0` (strictly `SPLIT_TRAIN = 0` records read; `data/sealed/obio_holdout_only.bin` untouched)
 - **Verdict:** `PASS`
 

@@ -1,0 +1,12 @@
+format = "OMEV02-MANIFEST-V1"
+repo = "accelerated-cure"
+evidentia_kernel_commit = "61ed15d6327b"
+evidentia_max_axioms = 0
+module_count = 1
+
+[[evp_module]]
+name = "OmegaBioLaws"
+file = "OmegaBioLaws.evp"
+sha256 = "8f908daf0e2eec78924c56d8833c00f7386bb21161b06b1bfc5e73ef2f6fb5dd"
+
+body_sha256 = "c83527d6b7b8cb20882f68836f44b99df053d02943b587d4c9e724f294a83830"
