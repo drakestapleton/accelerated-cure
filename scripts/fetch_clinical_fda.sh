@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Copyright 2026 M. Drake Stapleton (Accelerated Cure / Omega-Bio)
 #
 # Milestone 5B: Reproducible Public Clinical Registry & FAERS JSON Fetcher

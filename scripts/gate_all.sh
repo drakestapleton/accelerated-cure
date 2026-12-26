@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Copyright 2026 M. Drake Stapleton (Accelerated Cure / Omega-Bio)
 #
 # Master fail-closed verification gate for Accelerated Cure:
@@ -19,7 +19,7 @@ cd "$ROOT"
 
 OMC_BIN="${OMC_BIN:-/home/drakestapleton/omega-mv/seed/out/omc}"
 OMC_PIN="6ac2b1e7bd9b37f8800a0199960f9cb8170707d9fc58f51f3f00125a2d070173"
-LICENSE_PIN="c4cdd93ac70fe25b664c71dff5380032ad3d6b0b4474c43ad4d0edf7c7881fb2"
+LICENSE_PIN="610fb442aefb71c9272d5b4b2cf484107e033c31d0c9fb7607cb2ec59e97f6cb"
 INSPECTOR="${INSPECTOR:-/home/drakestapleton/.local/bin/omega-inspector}"
 EVIDENTIA_KERNEL_V2="${EVIDENTIA_KERNEL_V2:-/home/drakestapleton/.local/bin/evidentia_kernel_v2}"
 EVIDENTIA_STORE="${EVIDENTIA_STORE:-/home/drakestapleton/.local/bin/evidentia_store}"
@@ -97,7 +97,7 @@ if [ "$got_lic" != "$LICENSE_PIN" ]; then
   exit 1
 fi
 test -s NOTICE
-echo "PASS [license_notice]: canonical Apache-2.0 WITH LLVM-exception + NOTICE"
+echo "PASS [license_notice]: canonical MIT + NOTICE"
 
 if LC_ALL=C.UTF-8 grep -rnP '[\x{2013}\x{2014}]' --include='*.md' README.md MISSION.md AUDIT.md docs/; then
   echo "FAIL: em/en dash found in public markdown" >&2

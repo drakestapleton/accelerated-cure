@@ -56,4 +56,4 @@ Native `OMEV02` verification metadata (`proofs/OmegaBioLaws.omev2`, `231` declar
 
 ## License
 
-Licensed under `Apache-2.0 WITH LLVM-exception` (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). All datasets remain under their respective upstream open licenses (Broad DepMap CC BY 4.0, NIH NCI-ALMANAC public domain, RCSB PDB CC0).
+First-party software and bundled docs are licensed under the [MIT License](LICENSE) (see [NOTICE](NOTICE)). All datasets remain under their respective upstream open licenses (Broad DepMap CC BY 4.0, NIH NCI-ALMANAC public domain, RCSB PDB CC0).

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # Copyright 2026 M. Drake Stapleton (Accelerated Cure / Omega-Bio)
 #
 # B1 checks the frozen v1 hashes, nine input digests, exact output hashes,
