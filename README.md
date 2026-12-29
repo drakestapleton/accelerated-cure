@@ -50,7 +50,7 @@ Native `OMEV02` verification metadata (`proofs/OmegaBioLaws.omev2`, `231` declar
 
 ## Public Repositories
 
-- [Canonical Interplane repository](https://interplane.io/drakestapleton/accelerated-cure)
+- [Canonical GitHub repository](https://github.com/drakestapleton/accelerated-cure)
 - **GitHub Mirror:** https://github.com/drakestapleton/accelerated-cure
 - **Verification Engine (`omega-evidentia`):** https://github.com/drakestapleton/omega-evidentia
 

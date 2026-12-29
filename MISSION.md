@@ -2,7 +2,7 @@
 
 ## Founding Mission
 
-Modern computing can spend enormous energy chasing prestige math trophies while millions of families face pancreatic cancer, glioblastoma, and drug-resistant lung cancer every year. **Accelerated Cure** dedicates sovereign local compute on DGX Spark and the Pure Seeded Omega math collider to **100% open, free-to-view, formally verified cancer research** published openly on Interplane, GitHub, and Zenodo.
+Modern computing can spend enormous energy chasing prestige math trophies while millions of families face pancreatic cancer, glioblastoma, and drug-resistant lung cancer every year. **Accelerated Cure** dedicates sovereign local compute on DGX Spark and the Pure Seeded Omega math collider to **100% open, free-to-view, formally verified cancer research** published openly on GitHub and Zenodo.
 
 No paywalls. No hidden Python notebooks. No unverified claims. Every dataset hash, binary compiler pin, GPU kernel, formal Lean 4 proof, sealed holdout score, and wet-lab validation protocol is open infrastructure for all of humanity so that any mathematician, computational biologist, or oncology lab can inspect it, try to break it, improve it, and carry verified leads straight into experimental validation.
 

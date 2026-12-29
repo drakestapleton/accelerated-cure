@@ -6,12 +6,12 @@
 
 | Project | Revision examined |
 |---|---|
-| [Omega Evidentia](https://interplane.io/drakestapleton/omega-evidentia) | `7a69d1e8a1a80deb6d86009e2df32048809ce78e` |
+| [Omega Evidentia](https://github.com/drakestapleton/omega-evidentia) | `7a69d1e8a1a80deb6d86009e2df32048809ce78e` |
 | Yang | `c03e96c498d9acd92cfc845d9adcd01ada5d8c3b` |
 | Bazinga | `495a3e5e7e10e8a4d4c52a5d3c3a2c295916c9bf` |
 | Mathlib for the two reduced examples | `81a5d257c8e410db227a6665ed08f64fea08e997` |
 
-At the initial check, Evidentia HEAD and the three local tracking refs agreed with Interplane's advertised main revision. The working copy subsequently changed. All release results below use isolated builds of the pinned source. No changes were made to the other repositories.
+At the initial check, Evidentia HEAD and the three local tracking refs agreed with the forge's advertised main revision. The working copy subsequently changed. All release results below use isolated builds of the pinned source. No changes were made to the other repositories.
 
 ## Phase 1 reproduced
 
